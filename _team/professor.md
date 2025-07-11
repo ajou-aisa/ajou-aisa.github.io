@@ -1,0 +1,22 @@
+---
+layout: default
+
+image: oyh.jpg
+image_hidden: osv.png
+name_en: Young H. Oh
+name_kr: 오영환
+position: faculty
+interest: System & Computer Architecture
+# optional
+socials:
+    homepage: https://younghwanoh.github.io
+    scholar_id: 4x1sO8gAAAAJ # if none, blank
+    linkedin: youngh-oh
+    github: younghwanoh
+
+# This is for alumni (graduation, position, name_xx, degree, position)
+graduation: # if not graduated yet, please remain as blank
+jobtitle: # Samsung
+---
+
+

@@ -1,0 +1,23 @@
+"WWW":
+  color: "#28587b" # grey blue
+
+"HPCA":
+  color: "#a63358"
+
+"ISCA":
+  color: "#c73866"
+
+"PACT":
+  color: "#fe676e"
+
+"ASPLOS":
+  color: "#fd8f52"
+  txt_color: "#0a1015"
+
+"ISLPED":
+  color: "#ffbd71"
+  txt_color: "#0a1015"
+
+"PHD":
+  color: "#EEEEFF"
+  txt_color: "#0a1015"

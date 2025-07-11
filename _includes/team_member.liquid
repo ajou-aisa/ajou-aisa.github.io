@@ -1,0 +1,24 @@
+<br>
+<div class="profile float-left">
+  {% if include.member.image %}
+    {% assign profile_image_path = include.member.image | prepend: 'assets/img/people/' %}
+    {% assign profile_image_hidden = include.member.image_hidden | prepend: 'assets/img/people/' %}
+    {% assign profile_image_class = 'z-depth-1 rounded' %}
+    {% include figure.liquid loading="eager" path=profile_image_path class=profile_image_class alt=profile.image %}
+  {% endif %}
+</div>
+
+<div class="clearfix highlight1">
+  <em>Name:</em> {{ include.member.name_en }} {% if include.member.name_kr %}<small>({{ include.member.name_kr }})</small>{% endif %}<br>
+  {% if include.member.joined %}<em>Joined:</em> {{ include.member.joined }}<br>{% endif %}
+  {% if include.member.interest %}<em>Research Interest:</em> {{ include.member.interest }}<br>{% endif %}
+  {% if include.member.socials %}
+  <em>Social Contacts:</em>
+  <div class="team-social">
+    <div class="team-contact-icons">{% include team_contacts.liquid socials=include.member.socials %}</div>
+  </div>
+  {% endif %}
+  {% if include.member.more_info %}
+    <div class="more-info">{{ include.member.more_info }}</div>
+  {% endif %}
+</div>
