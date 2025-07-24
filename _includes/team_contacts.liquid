@@ -42,7 +42,8 @@
       {% if include.socials.homepage %}
       <i class="fa-solid fa-home fa-fw"></i>&nbsp;<a href="{{ social[1] }}" title="Website">Website</a>
       {% endif %}
-  {% endcase %}&nbsp;
+  {% endcase %}
+  <span style="display:inline-block; width:0.1em;"></span>
   {% comment %}
   {% if index+1 == forloop.index0 %}</li>{% endif %}
   {% endcomment %}
