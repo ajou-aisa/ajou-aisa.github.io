@@ -3,7 +3,7 @@ layout: page #if bibliography is needed
 #layout: default
 
 # Graduate students, please fill all the entries here
-image: your_pic.png # upload your profile img at /assets/img/
+image: # upload your profile img at /assets/img/member
 name_en: Your Name
 name_kr: 이름
 position: # phd | ms | combined | faculty | postdoc | ug

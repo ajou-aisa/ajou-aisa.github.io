@@ -1,13 +1,16 @@
 <br>
 <div class="row col-12">
 <div class="profile float-left">
+  {% assign profile_image_class = 'z-depth-1 rounded' %}
   {% if include.member.image %}
-    {% assign profile_image_path = include.member.image | prepend: 'assets/img/people/' %}
-    {% assign profile_image_class = 'z-depth-1 rounded' %}
-    {% assign profile_image_hidden = include.member.image_hidden | prepend: 'assets/img/people/' %}
-    {% assign profile_image_class_hidden = 'z-depth-1 rounded top' %}
+    {% assign profile_image_path = include.member.image | prepend: 'assets/img/member/' %}
     {% include figure.liquid loading="eager" path=profile_image_path class=profile_image alt=profile.image %}
-    {% include figure.liquid loading="eager" path=profile_image_hidden class=profile_image_class_hidden alt=profile.image %}
+    <!-- hidden image -->
+    {% if include.member.image_hidden %}
+      {% assign profile_image_hidden = include.member.image_hidden | prepend: 'assets/img/member/' %}
+      {% assign profile_image_class_hidden = 'z-depth-1 rounded top' %}
+      {% include figure.liquid loading="eager" path=profile_image_hidden class=profile_image_class_hidden alt=profile.image %}
+    {% endif %}
   {% endif %}
 </div>
 
