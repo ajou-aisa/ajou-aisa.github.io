@@ -25,8 +25,8 @@ Architecture (AISA)</span> Research Group.  We are a team passionate about
 exploring and building new ideas, and we enjoy analyzing and then, enlightening 
 new briliant insights on complex systems.
 
-:fire::fire: 아주대학교 AISA Research Group 홈페이지입니다.  열정있는 인턴 및 석박사과정
-학생들의 많은 지원 바랍니다! :fire::fire::rocket::sparkles::smiley:
+<center>:fire::fire: 아주대학교 AISA Research Group 홈페이지입니다.  열정있는 인턴 및 석박사과정
+학생들의 많은 지원 바랍니다! :fire::fire::rocket::sparkles:</center><br>
 
 #### <b>What We Do?</b>
 - <b>*Identifying vertical acceleration paths across

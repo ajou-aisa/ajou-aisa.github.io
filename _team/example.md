@@ -11,10 +11,10 @@ interest: All about Computer System# LLM # LLM, Serving System, etc.
 joined: 2025 # year
 # optional fields
 socials:
-    homepage: / # if none, blank
+    homepage: # if none, blank
     scholar_id: # if none, blank
-    linkedin:
-    github:
+    linkedin: # if none, blank
+    github: # if none, blank
 more_info: Glad to see you!
 
 # This is for alumni (graduation, position, name_xx, degree, position)

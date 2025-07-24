@@ -4,27 +4,45 @@
   {% assign index = forloop.index0 | divided_by: 3 | times: 3 %}
   {% if index == forloop.index0 %}<li class="row">{% endif %}
   {% endcomment %}
-  &nbsp;
   {% case social[0] %}
     {% when 'acm_id' %}
+      {% if include.socials.acm_id %}
       <i class="ai ai-acm fa-fw"></i>&nbsp;<a href="https://dl.acm.org/profile/{{ social[1] }}/" title="ACM DL">ACM Account</a>
+      {% endif %}
     {% when 'ieee_id' %}
+      {% if include.socials.ieee_id %}
       <i class="ai ai-ieee fa-fw"></i>&nbsp;<a href="https://ieeexplore.ieee.org/author/{{ social[1] }}/" title="IEEE Xplore">IEEE Account</a>
+      {% endif %}
     {% when 'email' %}
-      <i class="fa-solid fa-envelope fa-fw"></i>&nbsp;<a href="mailto:{{ social[1] | encode_email }}" title="email">email</a>
+      {% if include.socials.email %}
+      {% assign parts = social[1] | split: "@" %}
+      <i class="fa-solid fa-envelope fa-fw"></i>&nbsp;<a href="mailto:{{ social[1] | encode_email }}" title="email">{{ parts[0] }} [at] {{ parts[1] }}</a>
+      {% endif %}
     {% when 'github' %}
+      {% if include.socials.github %}
       <i class="fa-brands fa-github fa-fw"></i>&nbsp;<a href="https://github.com/{{ social[1] }}" title="GitHub">github</a>
+      {% endif %}
     {% when 'instagram' %}
+      {% if include.socials.instagram %}
       <i class="fa-brands fa-instagram fa-fw"></i>&nbsp;<a href="https://instagram.com/{{ social[1] }}" title="Instagram">Instagram</a>
+      {% endif %}
     {% when 'linkedin' %}
+      {% if include.socials.linkedin %}
       <i class="fa-brands fa-linkedin fa-fw"></i>&nbsp;<a href="https://www.linkedin.com/in/{{ social[1] }}" title="LinkedIn">LinkedIn</a>
+      {% endif %}
     {% when 'orcid_id' %}
+      {% if include.socials.orcid_id %}
       <i class="ai ai-orcid fa-fw"></i>&nbsp;<a href="https://orcid.org/{{ social[1] }}" title="ORCID">ORCID</a>
-    {% when 'scholar_userid' %}
+      {% endif %}
+    {% when 'scholar_id' %}
+      {% if include.socials.scholar_id %}
       <i class="ai ai-google-scholar fa-fw"></i>&nbsp;<a href="https://scholar.google.com/citations?user={{ social[1] }}" title="Google Scholar">Google Scholar</a>
+      {% endif %}
     {% when 'homepage' %}
+      {% if include.socials.homepage %}
       <i class="fa-solid fa-home fa-fw"></i>&nbsp;<a href="{{ social[1] }}" title="Website">Website</a>
-  {% endcase %}
+      {% endif %}
+  {% endcase %}&nbsp;
   {% comment %}
   {% if index+1 == forloop.index0 %}</li>{% endif %}
   {% endcomment %}

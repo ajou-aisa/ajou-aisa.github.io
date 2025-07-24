@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-AISA Research Group webpage is open! :sparkles: :rocket:
+AISA Research Group webpage is open! :sparkles: :rocket: :smiley:
