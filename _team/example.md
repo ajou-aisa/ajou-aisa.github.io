@@ -7,10 +7,10 @@ image: # upload your profile img at /assets/img/member
 name_en: Your Name
 name_kr: 이름
 position: # phd | ms | combined | faculty | postdoc | ug
-interest: All about Computer System# LLM # LLM, Serving System, etc.
+interest: All about Computer System # LLM, Serving System, etc.
 joined: 2025 # year
 # optional fields
-socials:
+socials: # if none, please remove this block
     homepage: # if none, blank
     scholar_id: # if none, blank
     linkedin: # if none, blank
