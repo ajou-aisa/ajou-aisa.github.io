@@ -5,8 +5,6 @@ layout: page
   <article>
     {% if site.team %}
       {% assign team_sorted = site.team | sort: 'joined' %}
-      {% assign positions = 'faculty,phd,ms,ug' | split: ',' %}
-
       <!-- parse team page placeholder info -->
       {% assign team_page = site.pages | where: "path", "_pages/team.md" | first %}
 
