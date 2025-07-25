@@ -1,5 +1,5 @@
 ---
-layout: page #if bibliography is needed
+layout: default #if bibliography is needed
 #layout: default
 
 # Graduate students, please fill all the entries here
