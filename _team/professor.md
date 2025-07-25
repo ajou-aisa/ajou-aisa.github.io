@@ -1,7 +1,7 @@
 ---
 layout: default
 
-image: oyh.jpg
+image: osv_soccer.png
 image_hidden: osv.png # works only if image is defined
 name_en: Young H. Oh
 name_kr: 오영환
