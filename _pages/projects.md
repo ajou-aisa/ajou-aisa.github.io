@@ -1,5 +1,5 @@
 ---
-layout: page
+layout: project
 title: projects
 permalink: /projects/
 description: open research projects of AISA

@@ -29,20 +29,3 @@ layout: default
     {% include giscus.liquid %}
   {% endif %}
 </div>
-
-<!-- correct numbering of references -->
-<script>
-document.addEventListener("DOMContentLoaded", function () {
-  const firstBib = document.querySelector("#bib1").querySelector("ol");;
-  const secondBib = document.querySelector("#bib2").querySelector("ol");;
-
-  if (firstBib && secondBib) {
-    const count = firstBib.querySelectorAll("li").length;
-    secondBib.setAttribute("start", count + 1);
-  }
-  document.querySelectorAll("ol.bibliography").forEach(function (ol) {
-    const start = parseInt(ol.getAttribute("start")) || 1;
-    ol.style.counterReset = "bib-counter " + (start - 1);
-  });
-});
-</script>
