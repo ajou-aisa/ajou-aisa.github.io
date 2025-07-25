@@ -16,18 +16,9 @@ nav_order: 3
 </div>
 
  효율적인 시스템을 설계하는 엔지니어들은 먼저 그 위에서 구동할 서비스, 환경,
-프로그램(Target Application) 을 정해야 합니다. AISA에서는 그런 관점에서 현재
-아래와 같은 AI 응용의 실행 환경에 집중하고, 성능적인 병목구간(혹은 Critical
-Path)을 분석 및 최적화하는 연구를 진행합니다.
-
-AISA에서는 아래 AI 알고리즘에 대해 논문과 코드를 분석하여 그 특성을 이해하고,
-때로는 효과적으로 최적화하는 방법을 찾습니다.  이를 위해서는 시스템 구조를
-구성하는 소프트웨어 및 하드웨어 전반에 대한 이해와 분석도구, 수학적 모델링 및
-디버깅 툴에 대한 지식을 필요로 합니다.
-
-언제나 하나의 응용만 목표로 최적화를 수행할 수 있으면 좋겠지만, 시스템의 범용성
-또한 비용적인 측면에서 염두는 해둬야하기 때문에 응용들끼리 프로그램 실행의
-공통적인 특징을 찾고, 성능에 중요한 명령어나 실행 패턴을 직접 찾아내기도 합니다.
+프로그램(Target Application) 을 정해야 합니다. AISA에서는 현재 아래와 같은 AI
+응용 및 환경에 집중하여 성능적인 병목구간(혹은 Critical Path)을 분석 및
+최적화하는 연구를 진행합니다.
 
 - *Agentic AI* (Small/Large Language Models, Reasoning, Test-time Scaling, etc.)
   {% cite nvidia2025gr00tn1 %}
@@ -42,6 +33,15 @@ AISA에서는 아래 AI 알고리즘에 대해 논문과 코드를 분석하여 
     - *Dynamically Compiled AI Models* (e.g., `torch.compile`)
       {% cite torchcompile % {% cite edram %}}
 {: .highlight}
+
+저희는 AI 알고리즘을 직접 설계하지는 않지만, 논문과 코드를 분석하여 그 특성을
+깊이 이해하고, 효율적으로 개선하는 방법을 찾습니다.  이를 위해서 시스템
+구조를 구성하는 소프트웨어 및 하드웨어 전반에 대한 구조를 폭넓게 공부하고,
+관련된 분석도구나 수학적 모델링, 디버깅 도구에 대한 지식을 익힙니다.
+
+하지만, 언제나 하나의 Target Application만을 위해 최적화할 수 있으면 좋겠지만,
+어느정도의 시스템 범용성 또한 생각해둬야하기 때문에 여러 응용들 간에 공통적으로
+성능에 중요한 명령어 세트나 실행/연산 패턴을 찾아내고 그것을 집중 최적화하기도 합니다.
 
 #### 관련교과목 및 스킬
  - *Course:* Mathematics for Machine Learning / Deep Learning System / Introduction to Data structure and Algorithm
