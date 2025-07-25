@@ -2,7 +2,7 @@
 layout: default
 
 image: oyh.jpg
-image_hidden: osv.png
+image_hidden: osv.png # works only if image is defined
 name_en: Young H. Oh
 name_kr: 오영환
 position: faculty

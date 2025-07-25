@@ -8,53 +8,43 @@ layout: page
       {% assign positions = 'faculty,phd,ms,ug' | split: ',' %}
 
       <!-- parse team page placeholder info -->
-      {% assign n_phd = site.team | where: "positions", "phd" | size %}
-      {% assign n_ms = site.team | where: "positions", "ms" | size %}
-      {% assign n_ug = site.team | where: "positions", "ug" | size %}
       {% assign team_page = site.pages | where: "path", "_pages/team.md" | first %}
 
       {% assign mockup = site.team | where: "slug", "example" | first %}
+      {% assign position_titles = "faculty:Faculty,phd:Ph.D.,ms:Master,ug:Undergraduate" | split: "," %}
 
-      {% for item in positions %}
+      {% for entry in position_titles %}
+        {% assign key_value = entry | split: ":" %}
+        {% assign key = key_value[0] %}
+        {% assign title = key_value[1] %}
+        {% assign n_title = site.team | where: "position", key | size %}
         <hr>
-        {% if item == 'faculty' %}
-          <div class="row col-12">
-          <h3>Faculty</h3>
-          </div>
-        {% elsif item == 'phd' %}
-          <div class="row col-12">
-          <h3>Ph.D. Student</h3>
-          </div>
-          {% if n_phd == 0 %}
-            {% for i in (1..team_page.mockup_cnt_phd) %}
-              {% include team_member.liquid member=mockup %}
-            {% endfor %}
-          {% endif %}
-        {% elsif item == 'ms' %}
-          <div class="row col-12">
-          <h3>Master Student</h3>
-          </div>
-          {% if n_ms == 0 %}
-            {% for i in (1..team_page.mockup_cnt_ms) %}
-              {% include team_member.liquid member=mockup %}
-            {% endfor %}
-          {% endif %}
-        {% elsif item == 'ug' %}
-          <div class="row col-12">
-          <h3>Under Graduate Student</h3>
-          </div>
-          {% if n_ug == 0 %}
-            {% for i in (1..team_page.mockup_cnt_ug) %}
-              {% include team_member.liquid member=mockup %}
-            {% endfor %}
-          {% endif %}
+        <div class="row col-12">
+        <h3>{{ title }}{% if title != "Faculty" %} Student{% endif %}</h3>
+        </div>
+        {% if n_title == 0 %}
+        <!-- empty in each position -->
+          {% case key %}
+            {% when 'faculty' %}
+              {% assign mockup_cnt = team_page.mockup_cnt_faculty %}
+            {% when 'phd' %}
+              {% assign mockup_cnt = team_page.mockup_cnt_phd %}
+            {% when 'ms' %}
+              {% assign mockup_cnt = team_page.mockup_cnt_ms %}
+            {% when 'ug' %}
+              {% assign mockup_cnt = team_page.mockup_cnt_ug %}
+          {% endcase %}
+          {% for i in (1..mockup_cnt) %}
+            {% include team_member.liquid member=mockup %}
+          {% endfor %}
+        {% else %}
+        <!-- if anyone exists -->
+          {% for member in team_sorted %}
+            {% if member.position contains key %}
+              {% include team_member.liquid member=member %}
+            {% endif %}
+          {% endfor %}
         {% endif %}
-
-        {% for member in team_sorted %}
-          {% if member.position contains item %}
-            {% include team_member.liquid member=member %}
-          {% endif %}
-        {% endfor %}
       {% endfor %}
 
     <hr>
@@ -62,10 +52,20 @@ layout: page
     <div class="alumni row">
 
     {% for member in site.data.alumni %}
+        {% case member.position %}
+          {% when 'faculty' %}
+            {% assign pos = "Faculty" %}
+          {% when 'phd' %}
+            {% assign pos = "Ph.D." %}
+          {% when 'ms' %}
+            {% assign pos = "Master" %}
+          {% when 'ug' %}
+            {% assign pos = "Undergraduate" %}
+        {% endcase %}
         <div class="col-11 col-sm-4 highlight1">
         <b><em>{{ member.name_en }}</em></b> {% if member.name_kr %}<small>({{ member.name_kr }})</small> {% endif %}
         <p><small>
-        {{ member.graduation }}.<br>
+        {{ pos }}, {{ member.graduation }}.<br>
         {% if member.jobtitle %}
           Now at {{ member.jobtitle }}
         {% endif %}
