@@ -1,8 +1,8 @@
 ---
 layout: default
 
-image: ssong.jpg
-image_hidden: ssong.png # works only if image is defined
+image: ssong2.jpg
+image_hidden: ssong.jpg # works only if image is defined
 name_en: Hyeon-jin Song
 name_kr: 송현진
 position: ms
