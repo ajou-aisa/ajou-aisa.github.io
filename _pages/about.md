@@ -26,7 +26,7 @@ exploring and building new ideas, and we enjoy analyzing and then, enlightening
 new briliant insights on complex systems.
 
 <center>:fire::fire: 아주대학교 AISA Research Group 홈페이지입니다.  열정있는 인턴 및 석박사과정
-학생들의 많은 지원 바랍니다! :fire::fire::rocket::sparkles:</center><br>
+학생들의 많은 지원 바랍니다! :fire::fire:</center><br>
 
 #### <b>What We Do</b>
 - <b>*We identify vertical acceleration paths across the full system
@@ -40,7 +40,7 @@ communication is key—whether through daily discussions or sharing big ideas.
 - <b>*Many of our projects start with small, even naïve ideas.*</b> But we
   value the early steps from the individual, including students. With deep
 curiosity, discussion and motivation, such ideas often evolve into meaningful
-innovations.
+innovations. :sunglasses:
 - Most importantly—<b>*we have fun doing it.*</b>
 {: .highlight1}
 
