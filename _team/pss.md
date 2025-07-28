@@ -10,7 +10,7 @@ interest: LLM Serving System
 skills: Python, C/C++
 # optional
 socials:
-    email: ss0204.park@gmail.com
+    email: sspark0204@ajou.ac.kr
     homepage: 
     scholar_id: 
     linkedin: 
