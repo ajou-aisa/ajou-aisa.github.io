@@ -9,15 +9,14 @@ name_en: Dong Kyu Kim
 name_kr: 김동규
 position: ug
 interest: Hardware & Software Co-optimized Accelerator Architecture.
-joined: 2024
 # optional fields
 socials:
-    email : john3451@ajou.ac.kr
+    email: john3451@ajou.ac.kr
     homepage:
     scholar_id:
     linkedin:
     github:
-more_info: Glad to see you!
+more_info:
 
 # This is for alumni (graduation, position, name_xx, degree, position)
 graduation: # Feb 2025 if not graduated yet, please remain as blank
