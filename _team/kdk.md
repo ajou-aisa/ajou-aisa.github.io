@@ -15,7 +15,7 @@ socials:
     homepage:
     scholar_id:
     linkedin:
-    github:
+    github: kdk2129
 more_info:
 
 # This is for alumni (graduation, position, name_xx, degree, position)
