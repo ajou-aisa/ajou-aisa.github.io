@@ -1,5 +1,5 @@
 ---
-layout: page #if bibliography is needed
+layout: default
 #layout: default
 
 # Graduate students, please fill all the entries here
@@ -11,11 +11,12 @@ position: ug
 interest: Hardware & Software Co-optimized Accelerator Architecture.
 joined: 2024
 # optional fields
-socials: # if none, please remove this block
-    homepage: # if none, blank
-    scholar_id: # if none, blank
-    linkedin: # if none, blank
-    github: # if none, blank
+socials:
+    email : john3451@ajou.ac.kr
+    homepage:
+    scholar_id:
+    linkedin:
+    github:
 more_info: Glad to see you!
 
 # This is for alumni (graduation, position, name_xx, degree, position)
