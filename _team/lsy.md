@@ -5,7 +5,7 @@ image: IMG_3247_a.jpg
 image_hidden: IMG_3247_a.png # works only if image is defined
 name_en: seo-young Lee
 name_kr: 이서영
-position: combined
+position: ug
 interest: LLM Serving System
 skills: Python, C
 # optional
