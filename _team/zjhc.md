@@ -2,7 +2,7 @@
 layout: default
 
 image: jhc.jpg
-image_hidden: jhc.png # works only if image is defined
+image_hidden: # secondary image when hovering mouse, works only if image is defined
 name_en: Huncheol Jeong
 name_kr: 정훈철
 position: ms

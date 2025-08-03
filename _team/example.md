@@ -4,7 +4,7 @@ layout: page #if bibliography is needed
 
 # Graduate students, please fill all the entries here
 image: # upload your profile img at /assets/img/member
-image2: # secondary image when hovering mouse, works only if image is defined
+image_hidden: # secondary image when hovering mouse, works only if image is defined
 name_en: Your Name
 name_kr: 이름
 position: # phd | ms | combined | faculty | postdoc | ug

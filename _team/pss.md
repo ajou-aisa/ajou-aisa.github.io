@@ -2,7 +2,7 @@
 layout: default
 
 image: pss.jpg
-image_hidden: pss.png # works only if image is defined
+image_hidden: # secondary image when hovering mouse, works only if image is defined
 name_en: Seong-su Park
 name_kr: 박성수
 position: ms

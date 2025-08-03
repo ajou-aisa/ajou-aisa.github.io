@@ -4,7 +4,7 @@ layout: default
 
 # Graduate students, please fill all the entries here
 image: kimdongkyu.JPG
-image2: # secondary image when hovering mouse, works only if image is defined
+image_hidden: # secondary image when hovering mouse, works only if image is defined
 name_en: Dong Kyu Kim
 name_kr: 김동규
 position: ug
