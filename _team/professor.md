@@ -8,6 +8,7 @@ name_kr: 오영환
 position: faculty
 interest: System & Computer Architecture
 skills: Python, C/C++, Chisel, Drawing
+joined: 2024
 # optional
 socials:
     email: younghoh@ajou.ac.kr

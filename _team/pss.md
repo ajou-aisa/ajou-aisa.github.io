@@ -8,6 +8,7 @@ name_kr: 박성수
 position: ms
 interest: LLM Serving System
 skills: Python, C/C++
+joined: 2024
 # optional
 socials:
     email: sspark0204@ajou.ac.kr

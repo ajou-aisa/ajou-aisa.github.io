@@ -8,6 +8,7 @@ name_kr: 정훈철
 position: ms
 interest: LLM Serving System
 skills: C, Python
+joined: 2024
 # optional
 socials:
     email: cancjf13@ajou.ac.kr

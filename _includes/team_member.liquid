@@ -20,8 +20,9 @@
 
 <div class="clearfix highlight1">
   <em>Name:</em> {{ include.member.name_en }} {% if include.member.name_kr %}<small>({{ include.member.name_kr }})</small>{% endif %}<br>
-  {% if include.member.joined %}<em>Joined:</em> {{ include.member.joined }}<br>{% endif %}
+  {% if include.member.joined and include.member.position != "faculty" %}<em>Joined:</em> {{ include.member.joined }}<br>{% endif %}
   {% if include.member.interest %}<em>Research Interest:</em> {{ include.member.interest }}<br>{% endif %}
+  {% if include.member.skills %}<em>Skills:</em> {{ include.member.skills }}<br>{% endif %}
   {% if include.member.socials %}
   <em>Social Contacts:</em>
   <div class="team-social">

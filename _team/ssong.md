@@ -8,6 +8,7 @@ name_kr: 송현진
 position: ms
 interest: LLM Serving System
 skills: Python, C/C++
+joined: 2024
 # optional
 socials:
     email: guswls8226@ajou.ac.kr
