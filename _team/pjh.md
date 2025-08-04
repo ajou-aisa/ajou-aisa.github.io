@@ -1,7 +1,7 @@
 ---
 layout: default
 
-image: pjh.jpg
+image: pjh.JPG
 image_hidden: 
 name_en: JiHee Park
 name_kr: 박지희
