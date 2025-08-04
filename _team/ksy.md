@@ -3,7 +3,7 @@ layout: default
 
 image: ksy.jpg
 image_hidden: 
-name_en: Seo-yun Kim
+name_en: SeoYun Kim
 name_kr: 김서윤
 position: ug
 interest: ANNS Optimization
