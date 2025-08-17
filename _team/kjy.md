@@ -2,7 +2,7 @@
 layout: default
 
 
-image: /assets/img/member/kjy.jpg
+image: kjy.jpg
 image_hidden: 
 name_en: JunYeong Kim
 name_kr: 김준영
