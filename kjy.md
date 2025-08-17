@@ -23,6 +23,3 @@ graduation:
 jobtitle: 
 
 ---
-
----
-
