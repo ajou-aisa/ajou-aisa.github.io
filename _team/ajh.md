@@ -12,7 +12,7 @@ joined: 2025
 skills: C, Python
 socials: 
     email: ahnbujang@ajou.ac.kr
-    homepage: anzam.kr
+    homepage: https://anzam.kr
     scholar_id: 
     linkedin: 
     github: jhpower901
