@@ -1,8 +1,8 @@
 ---
 layout: default
 
-image: pjs.png
-image_hidden: pjs.png # secondary image when hovering mouse, works only if image is defined
+image: pjs.jpg
+image_hidden:  # secondary image when hovering mouse, works only if image is defined
 name_en: Jisoon Park
 name_kr: 박지순
 position: ms
@@ -16,7 +16,7 @@ socials:
     scholar_id: # if none, blank
     linkedin: Jisoon Park
     github: JvWalk
-more_info: Someday, my dreams WILL come true...
+more_info: Someday, my dreams will come alive...
 
 # This is for alumni (graduation, position, name_xx, degree, position)
 graduation: # if not graduated yet, please remain as blank
