@@ -32,6 +32,9 @@ def convert_directory_to_csv(markdown_dir, output_csv):
         print("No front matter found.")
         return
 
+    # Sort entries by graduation year (ascending)
+    entries.sort(key=lambda x: x.get('graduation', 0) if isinstance(x.get('graduation'), (int, float)) else 0)
+
     # Write to CSV
     with open(output_csv, 'w', newline='', encoding='utf-8') as csvfile:
         fieldnames = ["name_en", "name_kr", "graduation", "position", "jobtitle"]
