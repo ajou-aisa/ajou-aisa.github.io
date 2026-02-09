@@ -19,6 +19,6 @@ socials:
 more_info:
 
 # This is for alumni (graduation, position, name_xx, degree, position)
-graduation: # if not graduated yet, please remain as blank
+graduation: 2026 # if not graduated yet, please remain as blank
 jobtitle: # Samsung
 ---

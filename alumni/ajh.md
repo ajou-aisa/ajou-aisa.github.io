@@ -19,8 +19,8 @@ socials:
 more_info: 
 
 
-graduation: 
-jobtitle: 
+graduation: 2026 
+jobtitle: Ajou University
 
 ---
 
