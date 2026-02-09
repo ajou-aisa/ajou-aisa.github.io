@@ -16,7 +16,7 @@ socials:
     scholar_id: # if none, blank
     linkedin: Jisoon Park
     github: JvWalk
-more_info: Someday, my dreams will come alive...
+more_info: Someday, my dreams will come true
 
 # This is for alumni (graduation, position, name_xx, degree, position)
 graduation: # if not graduated yet, please remain as blank
