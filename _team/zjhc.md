@@ -6,7 +6,7 @@ image_hidden: # secondary image when hovering mouse, works only if image is defi
 name_en: Huncheol Jeong
 name_kr: 정훈철
 position: ms
-interest: LLM Serving System
+interest: Robotics / Scheduling Optimization, LLM Serving System
 skills: C, Python
 joined: 2024
 # optional
