@@ -9,7 +9,7 @@ name_en: Yougn-shin Jung
 name_kr: 정영신
 position: ug
 interest: Hardware & Software Co-optimized Accelerator Architecture
-skills: C/C++, Java
+skills: C/C++, Python
 joined: 2025 # year
 # optional fields
 socials:
