@@ -73,6 +73,11 @@ ninja.data = [{
           description: "",
           section: "Team",handler: () => {
               window.location.href = "/team/kwj/";
+            },},{id: "team-lds",
+          title: 'Lds',
+          description: "",
+          section: "Team",handler: () => {
+              window.location.href = "/team/lds/";
             },},{id: "team-pjh",
           title: 'Pjh',
           description: "",
