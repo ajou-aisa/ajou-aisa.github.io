@@ -7,6 +7,7 @@ name_en: Dongsup Lee
 name_kr: 이동섭
 position: ug
 interest: On-device LLM Systems and RISC-V Accelerators
+skills: C, Verilog
 joined: 2026
 
 # optional fields
