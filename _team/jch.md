@@ -5,11 +5,11 @@ image: jch.jpg
 image_hidden:
 name_en: Chanhyeok Jo
 name_kr: 조찬혁
-position: ug
-interest: NPU, Compiler, System & Computer Architecture
+position: ms
+interest: Compiler, NPU, HW/SW Co-design
 joined: 2026
 socials:
-    linkedin: www.linkedin.com/in/chanjo13
+    linkedin: chanjo13
     github: mojoid0913
     email: mojoid0913@ajou.ac.kr
 more_info: 
