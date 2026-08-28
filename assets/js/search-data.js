@@ -63,11 +63,6 @@ ninja.data = [{
           description: "",
           section: "Team",handler: () => {
               window.location.href = "/team/kjy/";
-            },},{id: "team-ksy",
-          title: 'Ksy',
-          description: "",
-          section: "Team",handler: () => {
-              window.location.href = "/team/ksy/";
             },},{id: "team-kwj",
           title: 'Kwj',
           description: "",
@@ -83,11 +78,6 @@ ninja.data = [{
           description: "",
           section: "Team",handler: () => {
               window.location.href = "/team/lsi/";
-            },},{id: "team-pjh",
-          title: 'Pjh',
-          description: "",
-          section: "Team",handler: () => {
-              window.location.href = "/team/pjh/";
             },},{id: "team-pjs",
           title: 'Pjs',
           description: "",
