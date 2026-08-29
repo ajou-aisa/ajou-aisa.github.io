@@ -6,6 +6,7 @@ projects:
   end: '2026-12-31'
   funding: 4,917,500,000
   pi: 최영준
+  active: true
   students: 박지순, 조찬혁, 김도언
 - title: 온디바이스용 플래시메모리 기반 인공지능반도체 프로세서 기술 개발
   registration: RS-2025-02314443
@@ -14,6 +15,7 @@ projects:
   end: '2029-12-31'
   funding: 380,000,000
   pi: 이효근
+  active: true
   students: 송현진, 박성수, 정훈철
 - title: SDR 개방형 생태계 구축을 위한 RISC-V 기반 시스템 소프트웨어 기술 개발
   registration: RS-2024-00459774
@@ -22,6 +24,7 @@ projects:
   end: '2027-12-31'
   funding: 7,000,000,000
   pi: 이재욱
+  active: true
   students: 박지순, 박성수, 정훈철
 - title: 생성형 AI 추론 서비스의 효율적 확장을 위한 엣지-서버 다계층 협력 시스템
   registration: RS-2026-25600721
@@ -30,4 +33,5 @@ projects:
   end: '2030-08-31'
   funding: 50,000,000
   pi: 오영환
+  active: true
   students: 조찬혁, 김도언, (박성수, 정훈철)

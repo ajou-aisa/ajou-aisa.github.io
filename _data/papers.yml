@@ -112,14 +112,14 @@ experience:
 
 papers:
 - title: 'TandemServe: Network-Adaptive Prefill Orchestration for Edge–Cloud LLM Serving'
-  authors: Seongsu Park, Doeon Kim, Jihee Park, Young H. Oh
+  authors: Seongsu Park, Doeon Kim, Jihee Park, Young H. Oh*
   conf: Journal of Systems Architecture
   abbrev: JSA '26
   year: 2026
   if: '5.3'
   sci: SCIE
 - title: High-Coverage Outlier Representation in Low-Bit MX Formats for Efficient LLM Inference
-  authors: Youngmin Cho, Yoontae Lee, Rojin Park, Sunjae Lee, Jonghyeok Park, Jimin Lee, Young H. Oh, Jeongwoo Park
+  authors: Youngmin Cho, Yoontae Lee, Rojin Park, Sunjae Lee, Jonghyeok Park, Jimin Lee, Young H. Oh*, Jeongwoo Park*
   conf: The 44th IEEE/ACM International Conference on Computer-Aided Design
   abbrev: ICCAD '26
   year: 2026
@@ -127,7 +127,7 @@ papers:
   - color: green
     cont: BK21 IF 3
 - title: 'Nucleus: A Reconfigurable Long-Context LLM Accelerator Using Adaptive Outlier-Aware KV Cache Quantization'
-  authors: Youngmin Cho, Yoontae Lee, Rojin Park, Sunjae Lee, Jimin Lee, Jeongwoo Park, Young H. Oh
+  authors: Youngmin Cho, Yoontae Lee, Rojin Park, Sunjae Lee, Jimin Lee, Jeongwoo Park, Young H. Oh*
   conf: The 63rd ACM/IEEE Design Automation Conference (Work-in-Progress)
   url: https://63dac.conference-program.com/presentation/?id=WIP3279&sess=sess307
   abbrev: DAC '26 (WiP)
