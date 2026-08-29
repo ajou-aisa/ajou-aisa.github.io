@@ -19,7 +19,7 @@ socials:
 more_info: 
 
 
-graduation: 2026 
+graduation: 2025
 jobtitle: Ajou University
 
 ---

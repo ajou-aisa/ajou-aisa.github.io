@@ -49,10 +49,14 @@ layout: page
     <div class="row col-12">
     <h3>Alumni</h3>
     </div>
-    <br>
-    <div class="alumni row">
 
-    {% for member in site.data.alumni %}
+    {% assign undergraduate_alumni = site.data.alumni | where: "position", "ug" %}
+    {% assign graduate_alumni = site.data.alumni | where_exp: "member", "member.position != 'ug'" %}
+
+    {% if graduate_alumni.size > 0 %}
+    <h5 class="alumni-category">Graduate</h5>
+    <div class="alumni row">
+    {% for member in graduate_alumni %}
         {% case member.position %}
           {% when 'faculty' %}
             {% assign pos = "Faculty" %}
@@ -73,8 +77,26 @@ layout: page
         </small></p>
       </div>
     {% endfor %}
+    </div>
     {% endif %}
-  </div>
+
+    {% if undergraduate_alumni.size > 0 %}
+    <h5 class="alumni-category">Undergraduate</h5>
+    <div class="alumni row">
+    {% for member in undergraduate_alumni %}
+        <div class="col-11 col-sm-4 highlight1">
+        <b><em>{{ member.name_en }}</em></b> {% if member.name_kr %}<small>({{ member.name_kr }})</small> {% endif %}
+        <p><small>
+        Undergraduate{% if member.graduation %}, {{ member.graduation }}{% endif %}.<br>
+        {% if member.jobtitle %}
+          Now at {{ member.jobtitle }}
+        {% endif %}
+        </small></p>
+      </div>
+    {% endfor %}
+    </div>
+    {% endif %}
+    {% endif %}
 
 
   </article>

@@ -1049,6 +1049,56 @@ ul.bib-list {
   }
 }
 
+.venue-key {
+  margin-top: 0.35rem;
+  margin-bottom: 1.25rem;
+
+  .venue-key-title {
+    display: block;
+    margin-bottom: 0.35rem;
+    color: var(--global-text-color-light);
+    font-size: 0.68rem;
+    font-weight: 400;
+    letter-spacing: 0.02em;
+  }
+
+  ol.venue-legend {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 0.25rem;
+    margin: 0;
+
+    li {
+      margin: 0;
+
+      .abbr {
+        margin: 0;
+
+        abbr {
+          display: inline-flex;
+          align-items: center;
+          justify-content: center;
+          width: auto !important;
+          min-width: 4.25rem;
+          margin: 0;
+          padding: 0.3em 0.5em;
+          font-size: 0.68rem;
+          font-weight: 400;
+          line-height: 1;
+          vertical-align: middle;
+        }
+      }
+    }
+  }
+}
+
+.publication-search-bottom {
+  margin-top: 2rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--global-divider-color);
+}
+
 .img-crop{
   object-fit: cover;        /* optional: maintain aspect ratio */
   height: 305px;            /* ← desired cropped height */
@@ -1115,6 +1165,15 @@ pre {
 .highlight1 em{
   color: var(--global-tip-block) !important;
   font-style: normal;
+}
+
+.alumni-category {
+  margin: 1rem 0 0.65rem;
+  padding-left: 0.55rem;
+  border-left: 3px solid var(--global-theme-color);
+  color: var(--global-text-color);
+  font-size: 0.95rem;
+  font-weight: 500;
 }
 
 code {

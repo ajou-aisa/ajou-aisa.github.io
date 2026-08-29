@@ -14,6 +14,6 @@ socials:
     email: qkrwlgml2138@ajou.ac.kr
     github: pjiHeee
 
-graduation: 
+graduation: 2026
 jobtitle: 
 ---

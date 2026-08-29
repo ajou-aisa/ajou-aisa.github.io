@@ -14,6 +14,6 @@ socials:
     email: ksyksy1020@ajou.ac.kr
     github: ksyksy1020
 
-graduation: 
+graduation: 2026
 jobtitle: 
 ---

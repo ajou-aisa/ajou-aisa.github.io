@@ -3,7 +3,7 @@ layout: default
 
 image: IMG_3247_a.jpg
 image_hidden: # secondary image when hovering mouse, works only if image is defined
-name_en: seo-young Lee
+name_en: Seo-young Lee
 name_kr: 이서영
 position: ug
 interest: LLM Serving System
