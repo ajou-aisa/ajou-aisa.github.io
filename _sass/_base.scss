@@ -876,6 +876,47 @@ ul.bib-list {
           }
         }
 
+        .venue-badge {
+          border: 1px solid transparent;
+
+          a {
+            color: inherit !important;
+          }
+        }
+
+        // Category palette derived from the site's original venue colors.
+        .venue-hardware-top {
+          background: #3f5277;
+          color: #fff !important;
+        }
+
+        .venue-software-top {
+          background: #fe676e;
+          color: #fffaf5 !important;
+          text-shadow: 0 1px 1px rgb(60 20 24 / 35%);
+        }
+
+        .venue-cross-layer {
+          background: #705575;
+          color: #fff !important;
+        }
+
+        .venue-journal {
+          background: #59768e;
+          color: #fffaf5 !important;
+        }
+
+        .venue-short-form {
+          background: #ffbd71;
+          color: #0a1015 !important;
+        }
+
+        .venue-other {
+          background: #eeeeff;
+          border-color: #d5d5e8;
+          color: #0a1015 !important;
+        }
+
         .award {
           color: var(--global-theme-color) !important;
           border: 1px solid var(--global-theme-color);
