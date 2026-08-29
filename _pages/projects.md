@@ -135,5 +135,3 @@ modeling과 simulation은 가설을 비교하고 병목과 확장성을 설명�
 <div class="publications reference" id="bib2">
 {% bibliography --file ours --cited --query @inproceedings --template bib_wo_thumbnail --group_by none %}
 </div>
-<!-- spacing for anchors -->
-<div style="height: 650px;"></div>
