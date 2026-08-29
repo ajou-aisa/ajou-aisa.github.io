@@ -8,6 +8,30 @@ nav_order: 3
 ---
 
 <!-- pages/projects.md -->
+## Ongoing Research Projects
+---
+<div class="table-responsive funded-projects">
+  <table class="table project-table">
+    <thead>
+      <tr>
+        <th>Title</th>
+        <th>Period</th>
+        <th>Institute</th>
+      </tr>
+    </thead>
+    <tbody>
+    {% for project in site.data.projects.projects %}
+      <tr>
+        <td>{{ project.title | escape }}</td>
+        <td class="project-period">{{ project.start | escape }} – {{ project.end | escape }}</td>
+        <td>{{ project.institute | escape }}</td>
+      </tr>
+    {% endfor %}
+    </tbody>
+  </table>
+</div>
+
+<br>
 ## Target Applications
 ---
 {% include figure.liquid loading="eager" width="60%" path="assets/img/app.png" class="rounded mx-auto d-block img-crop" %}
@@ -21,17 +45,17 @@ nav_order: 3
 최적화하는 연구를 진행합니다.
 
 - *Agentic AI* (Small/Large Language Models, Reasoning, Test-time Scaling, etc.)
-  {% cite nvidia2025gr00tn1 %}
+  {% cite nvidia2025gr00tn1 --file app %}
 - *AI-based Robotics Extension* (Vision-Language Models, Depth Estimation, etc.)
-  {% cite kim2025reasoning %},
+  {% cite kim2025reasoning --file app %},
 - *Graph Analytics* (Approximated Nearest Neighbor Search, Graph Neural Network, etc.)
-  {% cite malkov2018hnsw %}
+  {% cite malkov2018hnsw --file app %}
 - *Conventional AI Models* (Transformer, Convolutional Neural Networks, etc.)
-  {% cite vaswani2023attn %}
+  {% cite vaswani2023attn --file app %}
 - *Emerging Dynamic Neural Networks* (Speculative Decoding, Early Exit, Mixture-of-Experts, etc.)
-  {% cite leviathan2023specdec %}
+  {% cite leviathan2023specdec --file app %}
     - *Dynamically Compiled AI Models* (e.g., `torch.compile`)
-      {% cite torchcompile % {% cite edram %}}
+      {% cite torchcompile --file app %}
 {: .highlight}
 
 저희는 AI 알고리즘을 직접 설계하지는 않지만, 논문과 코드를 분석하여 그 특성을
@@ -53,7 +77,7 @@ nav_order: 3
 ## References
 ---
 <div class="publications reference" id="bib1">
-{% bibliography --cited --query @misc --template bib_wo_thumbnail --group_by none %}
+{% bibliography --file app --cited --query @misc --template bib_wo_thumbnail --group_by none %}
 </div>
 
 <br><br>
@@ -73,13 +97,13 @@ AISA에서는 현재 아래 세 가지 세부주제에 대한 연구를 진행 �
 
 - *Computer Architecture and Algorithm for Acceleration* (ISA Extension,
   Performance Modeling)
-  {% cite a3acceleratingn %}, {% cite typedarchitectu %},
-  {% cite anedrambasedapp %}, {% cite acceleratinggen %}
+  {% cite a3acceleratingn --file ours %}, {% cite typedarchitectu --file ours %},
+  {% cite anedrambasedapp --file ours %}, {% cite acceleratinggen --file ours %}
 - *System Software Optimization* (DNN Compiler, Runtime, Scheduler)
-  {% cite layerweaveraqos %}, {% cite layerweavermaxi %},
-  {% cite angulardistance %}, {% cite aportableautoma %}
+  {% cite layerweaveraqos --file ours %}, {% cite layerweavermaxi --file ours %},
+  {% cite angulardistance --file ours %}, {% cite aportableautoma --file ours %}
 - *Light-weight Performance Estimation and Simulation* (Analytical/Hybrid Modeling, AI-based Estimation)
-  {% cite layerweaveraqos %}, {% cite layerweavermaxi %}
+  {% cite layerweaveraqos --file ours %}, {% cite layerweavermaxi --file ours %}
 {: .highlight}
 
 하지만, 일반적으로는 Target Application을 특정했을 때, 시스템의 병목구간을
@@ -116,7 +140,7 @@ AISA에서는 현재 아래 세 가지 세부주제에 대한 연구를 진행 �
 ## References
 ---
 <div class="publications reference" id="bib2">
-{% bibliography --cited --query @inproceedings --template bib_wo_thumbnail --group_by none %}
+{% bibliography --file ours --cited --query @inproceedings --template bib_wo_thumbnail --group_by none %}
 </div>
 <!-- spacing for anchors -->
 <div style="height: 650px;"></div>

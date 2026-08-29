@@ -1099,6 +1099,34 @@ ul.bib-list {
   border-top: 1px solid var(--global-divider-color);
 }
 
+.funded-projects {
+  margin-bottom: 1.5rem;
+}
+
+.project-table {
+  margin-bottom: 0;
+  color: var(--global-text-color);
+  font-size: 0.82rem;
+  line-height: 1.25;
+
+  th {
+    border-top: 0;
+    color: var(--global-text-color-light);
+    font-weight: 500;
+  }
+
+  th,
+  td {
+    padding: 0.22rem 0.55rem;
+    border-color: var(--global-divider-color);
+    vertical-align: middle;
+  }
+
+  .project-period {
+    white-space: nowrap;
+  }
+}
+
 .img-crop{
   object-fit: cover;        /* optional: maintain aspect ratio */
   height: 305px;            /* ← desired cropped height */
