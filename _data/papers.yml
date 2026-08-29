@@ -349,7 +349,7 @@ teach:
 - title: Operating System for ECE (ECE359)
   short: true
   date: 2024F, 2025F, 2026F
-- title: Computer Architecture
+- title: Computer Architecture (ECE352)
   short: true
   date: 2026F
 
@@ -442,6 +442,9 @@ activities:
   year: 2025
 - name: External Program Commitee
   title: MLSys '26
+  year: 2026
+- name: Reviewer
+  title: NeurIPS '26
   year: 2026
 - name: Reviewer
   title: ICML '26

@@ -9,16 +9,8 @@ nav_order: 3
 
 <!-- pages/projects.md -->
 ## Ongoing Research Projects
----
 <div class="table-responsive funded-projects">
   <table class="table project-table">
-    <thead>
-      <tr>
-        <th>Title</th>
-        <th>Period</th>
-        <th>Institute</th>
-      </tr>
-    </thead>
     <tbody>
     {% for project in site.data.projects.projects %}
       {% if project.active == true %}
@@ -38,13 +30,14 @@ nav_order: 3
 ---
 {% include figure.liquid loading="eager" width="85%" path="assets/img/app.png" class="rounded mx-auto d-block" %}
 <div class="caption">
-    Applications, analysis methods, and architecture-aware optimization.
+    Applications, analysis methods, and algorithm–system co-design.
 </div>
 
- 효율적인 AI 시스템 연구는 다양한 응용을 실제 워크로드로 구체화하고 그 실행
-특성을 측정하는 것에서 시작합니다. AISA는 언어와 에이전트, 로보틱스, 그래프,
-뇌공학과 유전체학, 동적 신경망에 이르는 응용에서 모델의 연산, 메모리 접근,
-데이터 이동과 동적 실행 특성을 분석합니다.
+ 효율적인 AI 연구는 응용의 목표와 알고리즘을 정확히 이해하는 것에서
+시작합니다. AISA는 모델의 수학적 구조, 계산 복잡도, 데이터 특성과 정확도를
+먼저 살펴보고, 실제 실행에서 나타나는 성능 특성을 함께 분석합니다. 언어와
+에이전트, 로보틱스, 그래프, 뇌공학과 유전체학, 동적 신경망을 주요 응용으로
+다룹니다.
 
 - *Language & Agentic AI* (LLM inference, reasoning, tool use, test-time scaling)
   {% cite nvidia2025gr00tn1 --file app %}
@@ -59,17 +52,18 @@ nav_order: 3
   {% cite torchcompile --file app %}
 {: .highlight}
 
-응용마다 모델과 데이터는 다르지만 분석 절차는 공유됩니다. 프로파일링과 tracing으로
-실행 시간, 연산, 메모리 접근과 통신을 측정하고, benchmarking과 simulation으로
-설계 대안을 비교하며, performance modeling으로 병목과 확장성을 설명합니다. 특히
-computer architecture는 연산 장치, 메모리 계층, 데이터 이동과 병렬 실행의 상호작용을
-해석하고 소프트웨어부터 하드웨어까지 적절한 최적화 지점을 찾는 핵심 기반입니다.
+응용마다 모델과 데이터는 다르지만 다양한 분석 방법을 공통적으로 활용할 수
+있습니다. 수식과 코드를 통해 알고리즘의 정확성, 복잡도와 수치적 특성을 분석하고,
+프로파일링, tracing과 hardware counter로 실제 실행을 측정합니다. Benchmarking,
+modeling과 simulation은 가설을 비교하고 병목과 확장성을 설명하는 데 사용됩니다.
+알고리즘과 수학적 이해, 그리고 시스템과 컴퓨터 구조에 대한 이해는 서로를 보완하며,
+문제에 따라 가장 설득력 있는 분석 방법과 최적화 지점을 선택합니다.
 
 #### Recommended Background
- - *Core courses:* Data Structures and Algorithms, Linear Algebra, Probability, and introductory Machine Learning
- - *Model foundations:* Deep Neural Networks, Attention, and Transformers
- - *Practical tools:* Linux, Python, and PyTorch
- - *Systems foundation:* Computer Architecture and basic performance analysis
+ - *Mathematical foundations:* Linear Algebra, Probability, Optimization, and numerical reasoning
+ - *Algorithms and models:* Data Structures and Algorithms, Machine Learning, Attention, and Transformers
+ - *Analysis methods:* Complexity analysis, benchmarking, profiling, modeling, and simulation
+ - *Systems and tools:* Linux, Python, PyTorch, and introductory Computer Architecture
  - *Domain extensions:* LLMs for language, VLA Models and ROS 2 for robotics
 {: .highlight1}
 
