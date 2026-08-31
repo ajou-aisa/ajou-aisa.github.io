@@ -127,7 +127,7 @@ papers:
   - color: green
     cont: BK21 IF 3
 - title: 'Nucleus: A Reconfigurable Long-Context LLM Accelerator Using Adaptive Outlier-Aware KV Cache Quantization'
-  authors: Youngmin Cho, Yoontae Lee, Rojin Park, Sunjae Lee, Jimin Lee, Jeongwoo Park, Young H. Oh*
+  authors: Youngmin Cho, Yoontae Lee, Rojin Park, Sunjae Lee, Jimin Lee, Jeongwoo Park*, Young H. Oh*
   conf: The 63rd ACM/IEEE Design Automation Conference (Work-in-Progress)
   url: https://63dac.conference-program.com/presentation/?id=WIP3279&sess=sess307
   abbrev: DAC '26 (WiP)
