@@ -33,7 +33,12 @@ ninja.data = [{
         },{id: "news-aisa-research-group-webpage-is-open-sparkles-rocket-smiley",
           title: 'AISA Research Group webpage is open! :sparkles: :rocket: :smiley:',
           description: "",
-          section: "News",},{id: "team-example",
+          section: "News",},{id: "team-dong",
+          title: 'Dong',
+          description: "",
+          section: "Team",handler: () => {
+              window.location.href = "/team/dong/";
+            },},{id: "team-example",
           title: 'Example',
           description: "",
           section: "Team",handler: () => {
