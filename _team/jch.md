@@ -7,6 +7,7 @@ name_en: Chanhyeok Jo
 name_kr: 조찬혁
 position: ms
 interest: Compiler, NPU, HW/SW Co-design
+skills: C/C++, Python, Linux
 joined: 2026
 socials:
     linkedin: chanjo13
