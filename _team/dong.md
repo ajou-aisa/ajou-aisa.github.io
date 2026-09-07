@@ -3,13 +3,13 @@ layout: page #if bibliography is needed
 #layout: default
 
 # Graduate students, please fill all the entries here
-image: # upload your profile img at /assets/img/member
+image: /assets/img/member/dong.jpg
 image_hidden: # secondary image when hovering mouse, works only if image is defined
-name_en: Your Name
-name_kr: 이름
-position: # phd | ms | combined | faculty | postdoc | ug
+name_en: Donghyeon Kim
+name_kr: 김동현
+position: ug
 interest: All about Computer System # LLM, Serving System, etc.
-joined: 2025 # year
+joined: 2026 # year
 # optional fields
 socials: # if none, please remove this block
     homepage: # if none, blank
