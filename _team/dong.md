@@ -3,7 +3,7 @@ layout: page #if bibliography is needed
 #layout: default
 
 # Graduate students, please fill all the entries here
-image: /assets/img/member/dong.jpg
+image: dong.jpg
 image_hidden: # secondary image when hovering mouse, works only if image is defined
 name_en: Donghyeon Kim
 name_kr: 김동현
