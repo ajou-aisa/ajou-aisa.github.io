@@ -13,10 +13,10 @@ joined: 2026 # year
 # optional fields
 socials: # if none, please remove this block
     homepage: # if none, blank
-    scholar_id: # if none, blank
+    e-mail: model3088@ajou.ac.kr
     linkedin: # if none, blank
-    github: # if none, blank
-more_info: Glad to see you!
+    github: model3088
+more_info: 
 
 # This is for alumni (graduation, position, name_xx, degree, position)
 graduation: # Feb 2025 if not graduated yet, please remain as blank
