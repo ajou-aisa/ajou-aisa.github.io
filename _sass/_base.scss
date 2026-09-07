@@ -876,6 +876,47 @@ ul.bib-list {
           }
         }
 
+        .venue-badge {
+          border: 1px solid transparent;
+
+          a {
+            color: inherit !important;
+          }
+        }
+
+        // Category palette derived from the site's original venue colors.
+        .venue-hardware-top {
+          background: #ffbd71;
+          color: #0a1015 !important;
+        }
+
+        .venue-software-top {
+          background: #fe676e;
+          color: #fffaf5 !important;
+          text-shadow: 0 1px 1px rgb(60 20 24 / 35%);
+        }
+
+        .venue-cross-layer {
+          background: #79527f;
+          color: #fff !important;
+        }
+
+        .venue-journal {
+          background: #59768e;
+          color: #fffaf5 !important;
+        }
+
+        .venue-short-form {
+          background: #3f5277;
+          color: #fff !important;
+        }
+
+        .venue-other {
+          background: #eeeeff;
+          border-color: #d5d5e8;
+          color: #0a1015 !important;
+        }
+
         .award {
           color: var(--global-theme-color) !important;
           border: 1px solid var(--global-theme-color);
@@ -1008,6 +1049,84 @@ ul.bib-list {
   }
 }
 
+.venue-key {
+  margin-top: 0.35rem;
+  margin-bottom: 1.25rem;
+
+  .venue-key-title {
+    display: block;
+    margin-bottom: 0.35rem;
+    color: var(--global-text-color-light);
+    font-size: 0.68rem;
+    font-weight: 400;
+    letter-spacing: 0.02em;
+  }
+
+  ol.venue-legend {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 0.25rem;
+    margin: 0;
+
+    li {
+      margin: 0;
+
+      .abbr {
+        margin: 0;
+
+        abbr {
+          display: inline-flex;
+          align-items: center;
+          justify-content: center;
+          width: auto !important;
+          min-width: 4.25rem;
+          margin: 0;
+          padding: 0.3em 0.5em;
+          font-size: 0.68rem;
+          font-weight: 400;
+          line-height: 1;
+          vertical-align: middle;
+        }
+      }
+    }
+  }
+}
+
+.publication-search-bottom {
+  margin-top: 2rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--global-divider-color);
+}
+
+.funded-projects {
+  margin-bottom: 1.5rem;
+}
+
+.project-table {
+  margin-bottom: 0;
+  color: var(--global-text-color);
+  font-size: 0.82rem;
+  line-height: 1.15;
+
+  th {
+    border-top: 0;
+    color: var(--global-text-color-light);
+    font-weight: 500;
+  }
+
+  th,
+  td {
+    padding: 0.08rem 0.45rem;
+    border-color: var(--global-divider-color);
+    vertical-align: middle;
+  }
+
+  .project-period {
+    white-space: nowrap;
+  }
+}
+
 .img-crop{
   object-fit: cover;        /* optional: maintain aspect ratio */
   height: 305px;            /* ← desired cropped height */
@@ -1074,6 +1193,15 @@ pre {
 .highlight1 em{
   color: var(--global-tip-block) !important;
   font-style: normal;
+}
+
+.alumni-category {
+  margin: 1rem 0 0.65rem;
+  padding-left: 0.55rem;
+  border-left: 3px solid var(--global-theme-color);
+  color: var(--global-text-color);
+  font-size: 0.95rem;
+  font-weight: 500;
 }
 
 code {

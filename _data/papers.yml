@@ -111,193 +111,204 @@ experience:
           \textbf{Keywords}: OpenCV, Hardware, Arduino
 
 papers:
-  - title: Angular Distance-Guided Neighbor Selection for Graph-Based Approximate Nearest Neighbor Search
-    authors: Sungjun Jung, Yongsang Park, Haeun Lee, Young H. Oh, and Jae W. Lee
-    url: https://ajou-aisa.github.io/data/www25_adanns.pdf
-    conf: The Web Conference
-    abbrev: WWW '25
-    year: 2025
-    date: Apr
-
-  - title: A 4-bit 4.5ns-Latency Pseudo-ReRAM Computing-In-Memory Macro with Self Error-Correcting DTC-based WL drivers and 6-bit CDAC-less Column ADCs having Ultra-narrow Pitch
-    authors: Jongho Kim, Young H. Oh, Hyeonsik Kim, Jae W. Lee, and Jintae Kim
-    url: https://ieeexplore.ieee.org/document/10151931
-    conf: "IEEE Transactions on Circuits and Systems II: Express Briefs"
-    if: 3.292
-    vi: vol. 70 (9), pp. 3228-3232
-    sci: SCIE
-    abbrev: IEEE TCAS-II '23
-    year: 2023
-    date: Sep
-
-  - title: "Universal Deep Learning Compiler: The end-to-end compiler-driven software infrastructure for AI accelerators and systems"
-    authors: Hanwoong Jung, Gyeongmin Lee, Bongjun Kim, Seokyoung Yoon, Heewoo Nam, Hyunjun Kim, Dongguen Lim, Young H. Oh, Hyunjun Shin, Hexiang Ji, Wei Chen, Ilya Palachev, Ilya Afanasyev, Dmitry Ryabko, and Pengcheng Liang
-    conf: The 4th International Workshop on Compilers for Machine Learning
-    url: https://www.c4ml.org/c4ml-2023
-    abbrev: C4ML-Workshop '23
-    year: 2023
-    date: Feb 26
-
-  - title: Hardware and Software Techniques for Improving NPU Resource Utilization
-    authors: Young H. Oh
-    conf: Ph.D. Thesis, Department of Electrical and Computer Engineering, Sungkyunkwan University
-    url: http://www.riss.kr/link?id=T16068044
-    abbrev: PHD '22
-    year: 2022
-    date: Feb 16
-
-  - title: "Layerweaver+: A QoS-aware Layer-wise DNN Scheduler for Multi-tenant Neural Processing Units"
-    authors: Young H. Oh, Yunho Jin, Tae Jun Ham, and Jae W. Lee
-    conf: IEICE Transactions on Information and Systems
-    url: https://ajou-aisa.github.io/data/tis22_layerweaver+.pdf
-    vi: vol. E105-D (2), pp. 427-431
-    if: 0.559
-    sci: SCIE
-    abbrev: IEICE TIS '22
-    year: 2022
-    date: Feb
-
-  - title: Accelerating Genomic Data Analytics with Composable Hardware Acceleration Framework
-    authors: Tae Jun Ham, David Bruns-Smith, Brendan Sweeney, Yejin Lee, Seong Hoon Seo, U Gyeong Song, Young H. Oh, Krste Asanovic, Jae W. Lee, and Lisa Wu
-    conf: "IEEE MICRO: Special Issue on Top Picks from the 2020 Computer Architecture Conferences"
-    url: https://ieeexplore.ieee.org/document/9400726
-    vi: vol. 41 (3), pp. 42-49
-    if: 4.175
-    sci: SCIE
-    abbrev: IEEE MICRO '21
-    year: 2021
-    date: May 01
-    
-  - title: "Layerweaver: Maximizing Resource Utilization of Neural Processing Units via Layer-Wise Scheduling"
-    authors: Young H. Oh, Seonghak Kim, Yunho Jin, Sam Son, Jonghyun Bae, Jongsung Lee, Yeonhong Park, Dong Uk Kim, Tae Jun Ham, and Jae W. Lee
-    conf: The 27th IEEE International Symposium on High Performance Computer Architecture
-    url: https://ajou-aisa.github.io/data/hpca21_layerweaver.pdf
-    abbrev: HPCA '21
-    year: 2021 
-    date: Feb 26
-    badge:
-      - color: green
-        cont: BK21 IF 4
-
-  - title: An 8-bit Ring-Amplifier based Mixed-Signal MAC Circuit with Full Digital Interface and Variable Accumulation Length
-    authors: Jongho Kim, Beomkyu Seo, Young H. Oh, Jung-Hoon Chun, Jae W. Lee, and Jintae Kim
-    conf: IEEE Access
-    url: https://ieeexplore.ieee.org/document/9310297
-    vi: vol. 9, pp. 5887-5894
-    if: 3.367
-    sci: SCIE
-    abbrev: IEEE Access '21
-    year: 2021
-    date: Jan 04
-
-  - title: "Genesis: A Hardware Acceleration Framework for Genomic Data Analysis"
-    authors: Tae Jun Ham, David Bruns-Smith, Brendan Sweeney, Yejin Lee, Seong Hoon Seo, U Gyeong Song, Young H. Oh, Krste Asanovic, Jae W. Lee and Lisa Wu
-    conf: The 47th ACM/IEEE International Symposium on Computer Architecture
-    award: "Selected as IEEE MICRO Top Picks from Computer Architecture Conferences in 2020. Selected for inclusion in ISCA@50 25-Year Retrospective: 1996-2020."
-    url: https://ajou-aisa.github.io/data/isca20_genesis.pdf
-    abbrev: ISCA '20
-    year: 2020
-    date: May 30
-    badge:
-      - color: green
-        cont: BK21 IF 4
-
-  - title: "$A^3$: Accelerating Neural Network Attention Mechanism with Approximation"
-    authors: Tae Jun Ham, Sung Jun Jung, Seonghak Kim, Young H. Oh, Yoon Ho Song, Junghoon Park, Sanghee Lee, Kyoung Park, Jae W. Lee, and Deog-Kyoon Jeong
-    conf: The 26th IEEE International Symposium on High Performance Computer Architecture
-    url: https://ajou-aisa.github.io/data/hpca20_a3.pdf
-    abbrev: HPCA '20
-    year: 2020
-    date: Feb 22
-    badge:
-      - color: green
-        cont: BK21 IF 4
-
-  - title: A Portable Automatic Data Quantizer for Deep Neural Networks
-    authors: Young H. Oh, Quan Quan, Daeyeon Kim, Seonghak Kim, Jun Heo, Jaeyoung Jang, Sung Jun Jung, and Jae W. Lee
-    conf: The 27th IEEE International Conference on Parallel Architectures and Compilation Techniques
-    url: https://ajou-aisa.github.io/data/pact18_libnumber.pdf
-    abbrev: PACT '18
-    year: 2018
-    date: Nov 01
-    badge:
-      - color: green
-        cont: BK21 IF 3
-
-  - title: "Typed Architectures: Architectural Support for Lightweight Scripting"
-    authors: Channoh Kim, Jaehyeok Kim, Sungmin Kim, Dooyoung Kim, Namho Kim, Gitae Na, Young H. Oh, Hyeon Gyu Cho, and Jae W. Lee
-    conf: The 22nd ACM Architectural Support for Programming Languages and Operating Systems
-    url: https://ajou-aisa.github.io/data/asplos17_typed.pdf
-    award: Selected as ASPLOS Highlight Session.
-    abbrev: ASPLOS '17
-    year: 2017
-    date: Apr 04
-    badge:
-      - color: green
-        cont: BK21 IF 4
-
-  - title: "Short-Circuit Dispatch: Accelerating Virtual Machine Interpreters on Embedded Processors"
-    authors: Channoh Kim, Sungmin Kim, Hyeon Gyu Cho, Dooyoung Kim, Jaehyeok Kim, Young H. Oh, Hakbeom Jang, and Jae W. Lee
-    conf: The 43rd IEEE/ACM International Symposium on Computer Architecture
-    url: https://ajou-aisa.github.io/data/isca16_scd.pdf
-    abbrev: ISCA '16
-    year: 2016
-    date: June 18
-    badge:
-      - color: green
-        cont: BK21 IF 4
-
-  - title: An eDRAM-Based Approximate Register File for GPUs
-    authors: Donghwan Jeong, Young H. Oh, Yongjun Park and Jae W. Lee
-    conf: "IEEE Design & Test: Special Issues on Approximate Computing"
-    url: https://ajou-aisa.github.io/data/ieeedt15_trrf.pdf
-    vi: vol. 33 (1), pp. 23-31
-    if: 1.527
-    sci: SCIE
-    abbrev: IEEE D&T '16
-    year: 2016
-    date: Feb
-
-  - title: "JAWS: A JavaScript Framework for Adaptive CPU-GPU Work Sharing"
-    authors: Xianglan Piao, Channoh Kim, Younghwan Oh, Huiying Li, Jin Cheon Kim, Hanjun Kim, and Jae W. Lee
-    conf: The 20th ACM SIGPLAN Symposium on Principles and Practice of Parallel Programming
-    url: https://ajou-aisa.github.io/data/ppopp15_jaws.pdf
-    abbrev: PPoPP-Poster '15
-    year: 2015
-    date: Jan 24
-    badge:
-      - color: green
-        cont: BK21 IF 3
-
-  - title: eDRAM-based Tiered-Reliability Memory with Applications to Low-Power Frame Buffers
-    authors: Kyungsang Cho, Yongjun Lee, Young H. Oh, Gyoo-cheol Hwang, and Jae W. Lee
-    conf: IEEE/ACM International Symposium on Low Power Electronics and Design 
-    url: https://ajou-aisa.github.io/data/ispled14_trm.pdf
-    abbrev: ISLPED '14
-    year: 2014 
-    date: Aug 11
-    badge:
-      - color: green
-        cont: BK21 IF 2
-
-  - title: Efficient CPU-GPU Work Sharing for Data-Parallel JavaScript Workloads
-    authors: Xianglan Piao, Channoh Kim, Younghwan Oh, Hanjun Kim, and Jae W. Lee
-    conf: The 23rd International World Wide Web Conference 
-    url: https://ajou-aisa.github.io/data/www14_cgws.pdf
-    abbrev: WWW-Poster '14
-    year: 2014
-    date: Apr 07
-    badge:
-      - color: green
-        cont: BK21 IF 4
-
-  - title: Automatic Runtime Selection of Best Hardware for Data-Parallel JavaScript Kernels via Lifelong Profiling
-    authors: Younghwan Oh, Xianglan Piao, Channoh Kim, and Jae W Lee
-    conf: The 2nd International Workshop on Parallelism in Mobile Platforms
-    url: https://ajou-aisa.github.io/data/prism14_cgce.pdf
-    abbrev: PRISM-Workshop '14
-    year: 2014
-    date: June 14
+- title: 'TandemServe: Network-Adaptive Prefill Orchestration for Edge–Cloud LLM Serving'
+  authors: Seongsu Park, Doeon Kim, Jihee Park, Young H. Oh*
+  conf: Journal of Systems Architecture
+  abbrev: JSA '26
+  year: 2026
+  if: '5.3'
+  sci: SCIE
+- title: High-Coverage Outlier Representation in Low-Bit MX Formats for Efficient LLM Inference
+  authors: Youngmin Cho, Yoontae Lee, Rojin Park, Sunjae Lee, Jonghyeok Park, Jimin Lee, Young H. Oh*, Jeongwoo Park*
+  conf: The 44th IEEE/ACM International Conference on Computer-Aided Design
+  abbrev: ICCAD '26
+  year: 2026
+  badge:
+  - color: green
+    cont: BK21 IF 3
+- title: 'Nucleus: A Reconfigurable Long-Context LLM Accelerator Using Adaptive Outlier-Aware KV Cache Quantization'
+  authors: Youngmin Cho, Yoontae Lee, Rojin Park, Sunjae Lee, Jimin Lee, Jeongwoo Park*, Young H. Oh*
+  conf: The 63rd ACM/IEEE Design Automation Conference (Work-in-Progress)
+  url: https://63dac.conference-program.com/presentation/?id=WIP3279&sess=sess307
+  abbrev: DAC '26 (WiP)
+  year: 2026
+  date: July 27
+  badge:
+  - color: green
+    cont: BK21 IF 3
+- title: Angular Distance-Guided Neighbor Selection for Graph-Based Approximate Nearest Neighbor Search
+  authors: Sungjun Jung, Yongsang Park, Haeun Lee, Young H. Oh, and Jae W. Lee
+  conf: The Web Conference
+  url: https://openreview.net/pdf/f7004653cbceb90f59e8f0520bfe875cb7a370a8.pdf
+  abbrev: WWW ‘25
+  year: 2025
+  date: Apr
+  badge:
+  - color: green
+    cont: BK21 IF 4
+- title: A 4-bit 4.5ns-Latency Pseudo-ReRAM Computing-In-Memory Macro with Self Error-Correcting DTC-based WL drivers and 6-bit CDAC-less Column ADCs having Ultra-narrow Pitch
+  authors: Jongho Kim, Young H. Oh, Hyeonsik Kim, Jae W. Lee, and Jintae Kim
+  conf: 'IEEE Transactions on Circuits and Systems II: Express Briefs'
+  url: https://ieeexplore.ieee.org/document/10151931
+  abbrev: IEEE TCAS-II ‘23
+  year: 2023
+  date: Sep
+  if: '3.292'
+  vi: vol. 70 (9), pp. 3228-3232
+  sci: SCIE
+- title: 'Universal Deep Learning Compiler: The end-to-end compiler-driven software infrastructure for AI accelerators and systems'
+  authors: Hanwoong Jung, Gyeongmin Lee, Bongjun Kim, Seokyoung Yoon, Heewoo Nam, Hyunjun Kim, Dongguen Lim, Young H. Oh, Hyunjun Shin, Hexiang Ji, Wei Chen, Ilya Palachev, Ilya Afanasyev, Dmitry Ryabko, and Pengcheng Liang
+  conf: The 4th International Workshop on Compilers for Machine Learning
+  url: https://www.c4ml.org/c4ml-2023
+  abbrev: C4ML-Workshop ‘23
+  year: 2023
+  date: Feb 26
+- title: Hardware and Software Techniques for Improving NPU Resource Utilization
+  authors: Young H. Oh
+  conf: Ph.D. Thesis, Department of Electrical and Computer Engineering, Sungkyunkwan University
+  url: http://www.riss.kr/link?id=T16068044
+  abbrev: PHD ‘22
+  year: 2022
+  date: Feb 16
+- title: 'Layerweaver+: A QoS-aware Layer-wise DNN Scheduler for Multi-tenant Neural Processing Units'
+  authors: Young H. Oh, Yunho Jin, Tae Jun Ham, and Jae W. Lee
+  conf: IEICE Transactions on Information and Systems
+  url: https://younghwanoh.github.io/pubs/tis22_layerweaver+.pdf
+  abbrev: IEICE TIS ‘22
+  year: 2022
+  date: Feb
+  if: '0.559'
+  vi: vol. E105-D (2), pp. 427-431
+  sci: SCIE
+- title: Accelerating Genomic Data Analytics with Composable Hardware Acceleration Framework
+  authors: Tae Jun Ham, David Bruns-Smith, Brendan Sweeney, Yejin Lee, Seong Hoon Seo, U Gyeong Song, Young H. Oh, Krste Asanovic, Jae W. Lee and Lisa Wu
+  conf: 'IEEE MICRO: Special Issue on Top Picks from the 2020 Computer Architecture Conferences'
+  url: https://ieeexplore.ieee.org/document/9400726
+  abbrev: IEEE MICRO ‘21
+  year: 2021
+  date: May 01
+  if: '4.175'
+  vi: vol. 41 (3), pp. 42-49
+  sci: SCIE
+- title: 'Layerweaver: Maximizing Resource Utilization of Neural Processing Units via Layer-Wise Scheduling'
+  authors: Young H. Oh, Seonghak Kim, Yunho Jin, Sam Son, Jonghyun Bae, Jongsung Lee, Yeonhong Park, Dong Uk Kim, Tae Jun Ham, and Jae W. Lee
+  conf: The 27th IEEE International Symposium on High Performance Computer Architecture
+  url: http://younghwanoh.github.io/pubs/hpca21_layerweaver.pdf
+  abbrev: HPCA ‘21
+  year: 2021
+  date: Feb 26
+  badge:
+  - color: green
+    cont: BK21 IF 4
+- title: An 8-bit Ring-Amplifier based Mixed-Signal MAC Circuit with Full Digital Interface and Variable Accumulation Length
+  authors: Jongho Kim, Beomkyu Seo, Young H. Oh, Jung-Hoon Chun, Jae W. Lee, and Jintae Kim
+  conf: IEEE Access
+  url: https://ieeexplore.ieee.org/document/9310297
+  abbrev: IEEE Access ‘21
+  year: 2021
+  date: Jan 04
+  if: '3.367'
+  vi: vol. 9, pp. 5887-5894
+  sci: SCIE
+- title: '$A^3$: Accelerating Neural Network Attention Mechanism with Approximation'
+  authors: Tae Jun Ham, Sung Jun Jung, Seonghak Kim, Young H. Oh, Yoon Ho Song, Junghoon Park, Sanghee Lee, Kyoung Park, Jae W. Lee and Deog-Kyoon Jeong
+  conf: The 26th IEEE International Symposium on High Performance Computer Architecture
+  url: http://younghwanoh.github.io/pubs/hpca20_a3.pdf
+  abbrev: HPCA ‘20
+  year: 2020
+  date: Feb 22
+  badge:
+  - color: green
+    cont: BK21 IF 4
+- title: 'Genesis: A Hardware Acceleration Framework for Genomic Data Analysis'
+  authors: Tae Jun Ham, David Bruns-Smith, Brendan Sweeney, Yejin Lee, Seong Hoon Seo, U Gyeong Song, Young H. Oh, Krste Asanovic, Jae W. Lee and Lisa Wu
+  conf: The 47th ACM/IEEE International Symposium on Computer Architecture
+  url: http://younghwanoh.github.io/pubs/isca20_genesis.pdf
+  abbrev: ISCA ‘20
+  year: 2020
+  date: May 30
+  award: 'Selected as IEEE MICRO Top Picks from Computer Architecture Conferences in 2020. Selected for inclusion in ISCA@50 25-Year Retrospective: 1996-2020.'
+  badge:
+  - color: green
+    cont: BK21 IF 4
+- title: A Portable Automatic Data Quantizer for Deep Neural Networks
+  authors: Young H. Oh, Quan Quan, Daeyeon Kim, Seonghak Kim, Jun Heo, Jaeyoung Jang, Sung Jun Jung, and Jae W. Lee
+  conf: The 27th IEEE International Conference on Parallel Architectures and Compilation Techniques
+  url: http://younghwanoh.github.io/pubs/pact18_libnumber.pdf
+  abbrev: PACT ‘18
+  year: 2018
+  date: Nov 01
+  badge:
+  - color: green
+    cont: BK21 IF 3
+- title: 'Typed Architectures: Architectural Support for Lightweight Scripting'
+  authors: Channoh Kim, Jaehyeok Kim, Sungmin Kim, Dooyoung Kim, Namho Kim, Gitae Na, Young H. Oh, Hyeon Gyu Cho, and Jae W. Lee
+  conf: The 22nd ACM Architectural Support for Programming Languages and Operating Systems
+  url: http://younghwanoh.github.io/pubs/asplos17_typed.pdf
+  abbrev: ASPLOS ‘17
+  year: 2017
+  date: Apr 04
+  award: Selected as ASPLOS Highlight Session.
+  badge:
+  - color: green
+    cont: BK21 IF 4
+- title: 'Short-Circuit Dispatch: Accelerating Virtual Machine Interpreters on Embedded Processors'
+  authors: Channoh Kim, Sungmin Kim, Hyeon Gyu Cho, Dooyoung Kim, Jaehyeok Kim, Young H. Oh, Hakbeom Jang, and Jae W. Lee
+  conf: The 43rd IEEE/ACM International Symposium on Computer Architecture
+  url: http://younghwanoh.github.io/pubs/isca16_scd.pdf
+  abbrev: ISCA ‘16
+  year: 2016
+  date: June 18
+  badge:
+  - color: green
+    cont: BK21 IF 4
+- title: An eDRAM-Based Approximate Register File for GPUs
+  authors: Donghwan Jeong, Young H. Oh, Yongjun Park and Jae W. Lee
+  conf: 'IEEE Design & Test: Special Issues on Approximate Computing'
+  url: http://younghwanoh.github.io/pubs/ieeedt15_trrf.pdf
+  abbrev: IEEE D&T ‘16
+  year: 2016
+  date: Feb
+  if: '1.527'
+  vi: vol. 33 (1), pp. 23-31
+  sci: SCIE
+- title: 'JAWS: A JavaScript Framework for Adaptive CPU-GPU Work Sharing'
+  authors: Xianglan Piao, Channoh Kim, Younghwan Oh, Huiying Li, Jin Cheon Kim, Hanjun Kim, and Jae W. Lee
+  conf: The 20th ACM SIGPLAN Symposium on Principles and Practice of Parallel Programming
+  url: http://younghwanoh.github.io/pubs/ppopp15_jaws.pdf
+  abbrev: PPoPP-Poster ‘15
+  year: 2015
+  date: Jan 24
+  badge:
+  - color: green
+    cont: BK21 IF 3
+- title: eDRAM-based Tiered-Reliability Memory with Applications to Low-Power Frame Buffers
+  authors: Kyungsang Cho, Yongjun Lee, Young H. Oh, Gyoo-cheol Hwang, and Jae W. Lee
+  conf: IEEE/ACM International Symposium on Low Power Electronics and Design
+  url: http://younghwanoh.github.io/pubs/ispled14_trm.pdf
+  abbrev: ISLPED ‘14
+  year: 2014
+  date: Aug 11
+  badge:
+  - color: green
+    cont: BK21 IF 1
+- title: Efficient CPU-GPU Work Sharing for Data-Parallel JavaScript Workloads
+  authors: Xianglan Piao, Channoh Kim, Younghwan Oh, Hanjun Kim, and Jae W. Lee
+  conf: The 23rd International World Wide Web Conference
+  url: http://younghwanoh.github.io/pubs/www14_cgws.pdf
+  abbrev: WWW-Poster ‘14
+  year: 2014
+  date: Apr 07
+  badge:
+  - color: green
+    cont: BK21 IF 4
+- title: Automatic Runtime Selection of Best Hardware for Data-Parallel JavaScript Kernels via Lifelong Profiling
+  authors: Younghwan Oh, Xianglan Piao, Channoh Kim, and Jae W Lee
+  conf: The 2nd International Workshop on Parallelism in Mobile Platforms
+  url: http://younghwanoh.github.io/pubs/prism14_cgce.pdf
+  abbrev: PRISM-Workshop ‘14
+  year: 2014
+  date: June 14
 
 awards:
   - title: Retrospective of the years 1996 through 2020 on the 50th anniversary of ISCA
@@ -326,110 +337,121 @@ skills:
     description: MAESTRO, Gem5, GPGPU-sim, Nvprof, Intel Pin, Perf
 
 teach:
-  - title: Operating System for ECE (ECE359)
-    date: 2024F
-  - title: System Programming (ECE257)
-    date: 2024F
-  - title: Logic Circuit (ECE252)
-    date: 2024S, 2025S
-  - title: Advanced Topics in Computer 1 (ECE752)
-    description: Graduate Course for AI Serving System Covering from Edge to Clouds Reviewing Vertical Stack of AI Services Such As LLM, Vision, etc.
-    date: 2024S
-  - title: Samsung DS Department NPEX Course
-    description: Short-Term Courses for Open-source DNN Accelerator & Compiler Stacks (TVM-FPGA Lab, Roofline Analysis)
-    date: Short-term 2019, 2020, 2021
-  - title: Hardware System Design (SNU 4190.309A)
-    description: Teaching Assistant for Verilog Logic Design Lab, FPGA Implementation of DNN Accelerator, Matrix Multiplier, etc. on Xilinx FPGA
-    date: Spring 2018
-  - title: Computer Architecture (SKKU ICE3003)
-    description: Teaching Assistant
-    date: Spring 2014
+- title: Samsung DS Department NPEX Course
+  date: Short-term 2019, 2020, 2021
+  description: Short-Term Courses for Open-source DNN Accelerator & Compiler Stacks (TVM-FPGA Lab, Roofline Analysis)
+- title: Logic Circuit (ECE252)
+  short: true
+  date: 2024S, 2025S, 2026S
+- title: System Programming (ECE257)
+  short: true
+  date: 2024F
+- title: Operating System for ECE (ECE359)
+  short: true
+  date: 2024F, 2025F, 2026F
+- title: Computer Architecture (ECE352)
+  short: true
+  date: 2026F
 
 patents:
-  - title: Scheduler, Method for Operating the Same and Neural Network Accelerator System Including the Same
-    apply: 17/170,109
-    number: US Pending - US-20210373944-A1
-    remark: Selcted as Samsung Strategic Patent (A1-level)
-    authors: Seung Wook Lee, Jae Wook Lee, Seonghak Kim, Tae Jun Ham
-  - title: Method For Accelerating Candidate Selection based on Similarity and Accelerator for Performing Candidate Selection
-    number: US Pending - US-20200311182-A1
-    authors: Tae Jun Ham, Seonghak Kim, Sungjun Jung, Jaewook Lee, Deog-Kyoon Jeong, Minsoo Lim
-    apply: 16/831,481
-  - title: Apparatus and method for optimized execution of program
-    authors: Jae Wook Lee, Xianglan Piao, Channoh Kim
-    ktitle: 프로그램의 최적화 실행을 위한 장치 및 방법
-    kauthors: 이재욱, 박향란, 김찬노
-    number: >
-         KR Registration: 10-1569142 / KR Application: 10-2014-0161149
-  - title: SCHEDULER, METHOD FOR OPERATING THE SAME AND ELECTRONIC DEVICE INCLUDING THE SAME
-    authors: Jae Wook Lee, Tae Jun Ham, Yunho Jin
-    ktitle: 스케줄러, 스케줄러의 동작 방법 및 이를 포함한 전자 장치
-    kauthors: 이재욱, 함태준, 진윤호
-    number: >
-         KR Application: 10-2021-0154784
-  - title: SCHEDULER, METHOD FOR OPERATING THE SAME AND ELECTRONIC DEVICE INCLUDING THE SAME
-    authors: Seung Wook Lee, Jae Wook Lee, Sam Son, Yunho Jin, Tae Jun Ham
-    ktitle: 스케줄러, 스케줄러의 동작 방법 및 이를 포함한 전자 장치
-    kauthors: 이승욱, 이재욱, 손샘, 진윤호, 함태준
-    number: >
-         KR Application: 10-2020-0132759
-  - title: SCHEDULER, METHOD FOR OPERATING THE SAME AND ACCELERATOR SYSTEM INCLUDING THE SAME
-    authors: Seung Wook Lee, Jae Wook Lee, Seonghak Kim, Tae Jun Ham
-    ktitle: 스케줄러, 스케줄러의 동작 방법 및 이를 포함한 가속기 시스템
-    kauthors: 이승욱, 이재욱, 김성학, 함태준
-    number: >
-         KR Application: 10-2020-0065626
-  - title: METHOD FOR ACCELERATING CANDIDATE SELECTION BASED ON SIMILARITY AND ACCELERATOR FOR PERFORMING CANDIDATE SELECTION
-    authors: Tae Jun Ham, Seonghak Kim, Sungjun Jung, Jae Wook Lee, Deog-Kyoon Jeong, Minsoo Lim
-    ktitle: 유사도에 따라 후보 선택을 가속하는 방법 및 후보 선택을 수행하는 가속기
-    kauthors: 함태준, 김성학, 정성준, 이재욱, 정덕균, 임민수
-    number: >
-         KR Application: 10-2019-0035790
+- title: Scheduler, Method for Operating the Same and Neural Network Accelerator System Including the Same
+  authors: Seung Wook Lee, Jae Wook Lee, Seonghak Kim, Tae Jun Ham
+  number: US Granted - US-20210373944-A1
+  apply: 17/170,109
+  status: 등록, 2025/04/15
+  remark: Selcted as Samsung Strategic Patent (A1-level)
+- title: Method For Accelerating Candidate Selection based on Similarity and Accelerator for Performing Candidate Selection
+  authors: Tae Jun Ham, Seonghak Kim, Sungjun Jung, Jaewook Lee, Deog-Kyoon Jeong, Minsoo Lim
+  number: US Granted - US-20200311182-A1
+  apply: 16/831,481
+  status: 등록, 2025/04/25
+- title: Apparatus and method for optimized execution of program
+  authors: Jae Wook Lee, Xianglan Piao, Channoh Kim
+  ktitle: 프로그램의 최적화 실행을 위한 장치 및 방법
+  kauthors: 이재욱, 박향란, 김찬노
+  number: 'KR Registration: 10-1569142 / KR Application: 10-2014-0161149'
+  status: 프로그램 등록
+- title: SCHEDULER, METHOD FOR OPERATING THE SAME AND ELECTRONIC DEVICE INCLUDING THE SAME
+  authors: Jae Wook Lee, Tae Jun Ham, Yunho Jin
+  ktitle: 스케줄러, 스케줄러의 동작 방법 및 이를 포함한 전자 장치
+  kauthors: 이재욱, 함태준, 진윤호
+  number: 'KR Application: 10-2021-0154784'
+  status: 출원, 2021/11/11
+- title: SCHEDULER, METHOD FOR OPERATING THE SAME AND ELECTRONIC DEVICE INCLUDING THE SAME
+  authors: Seung Wook Lee, Jae Wook Lee, Sam Son, Yunho Jin, Tae Jun Ham
+  ktitle: 스케줄러, 스케줄러의 동작 방법 및 이를 포함한 전자 장치
+  kauthors: 이승욱, 이재욱, 손샘, 진윤호, 함태준
+  number: 'KR Application: 10-2020-0132759'
+  status: 출원, 2020/10/14
+- title: SCHEDULER, METHOD FOR OPERATING THE SAME AND ACCELERATOR SYSTEM INCLUDING THE SAME
+  authors: Seung Wook Lee, Jae Wook Lee, Seonghak Kim, Tae Jun Ham
+  ktitle: 스케줄러, 스케줄러의 동작 방법 및 이를 포함한 가속기 시스템
+  kauthors: 이승욱, 이재욱, 김성학, 함태준
+  number: 'KR Application: 10-2020-0065626'
+  status: 등록, 2025/09/12
+- title: METHOD FOR ACCELERATING CANDIDATE SELECTION BASED ON SIMILARITY AND ACCELERATOR FOR PERFORMING CANDIDATE SELECTION
+  authors: Tae Jun Ham, Seonghak Kim, Sungjun Jung, Jae Wook Lee, Deog-Kyoon Jeong, Minsoo Lim
+  ktitle: 유사도에 따라 후보 선택을 가속하는 방법 및 후보 선택을 수행하는 가속기
+  kauthors: 함태준, 김성학, 정성준, 이재욱, 정덕균, 임민수
+  number: 'KR Application: 10-2019-0035790'
+  status: 출원, 2020/02/20
 
 opensrc:
-  - title: "UDLC: Universal Deep Learning Compiler"
-    note: (Under Development)
-    highlight: UDLC
-    year: 2023
-    description: UDLC is an MLIR-based compilation framework that supports a wide range of accelerator platforms, including GPUs for datacenters (i.e., NVIDIA and AMD GPUs), custom accelerators for mobile devices (i.e., NPU), and memory-centric device extensions like PIM (Processing-in-Memory). One of its standout features is its ability to optimize and generate code for heterogeneous, distributed systems by defining the hardware platform's architecture graph and specifications. 
-    contrib: I focused on developing an efficient runtime that achives additional performance boost when running the compiler-generated code. This includes features such as handling dynamically-shaped input tensors, asynchronous operator scheduling, and dynamic tensor offloading (device DRAM to host DRAM, NVMe, etc.) at runtime.
-
-  - title: "OpenDNN: An Open-source, cuDNN-like Deep Learning Primitive Library"
-    highlight: OpenDNN
-    year: 2019
-    url: https://github.com/SNU-ARC/opendnn
-    description: OpenDNN is an open-source, cuDNN-like deep learning primitive library to support various framework and hardware architectures such as CPU, GPU, and FPGA. OpenDNN is implemented using CUDA and OpenCL and ported on popular DNN frameworks (Caffe, Tensorflow, and DarkNet).
-    contrib: I developed several handwritten GPU/FPGA kernels for convolution, fully-connected layers, softmax, etc. Also, I also designed the overall structure of in-house DNN inference framework which is the strip-down version of Caffe.
-
-  - title: "libnumber: A Portable, Automatic Data Quantizer for Deep Neural Networks"
-    highlight: libnumber
-    year: 2018
-    url: https://github.com/SNU-ARC/libnumber
-    description: libnumber is a portable, automatic quantization framework for DNNs. It supports a vast range of quantized data formats with variable bit widths and layer-wise quantization for weights and activations.
-    contrib: I mainly designed and integrated the interface of libnumber with an HLS-based performance estimator. It was the key design point to make an easy and flexible user interface while covering a wide range of parameter search space.
-
-  - title: Implementation of Iterative Pruning on TensorFlow 
-    note: (Personal Project)
-    url: https://github.com/younghwanoh/impl-pruning-tf
-    year: 2016
-    description: An open-source implementation of Song et al., "Learning both Weights and Connections for Efficient Neural Network.", NIPS '15. I used Embedding Lookup Sparse operators in TensorFlow 1.0 and evaluated its performance impacts. This was a very quick prototype after the first rise of DNN pruning methods at that time. Although it has a lot of limitations, many researchers showed interest and it was pretty exciting (+163 stars).
-
-  - title: "epic.py: Easy Graph Plotting Library"
-    hightlihgt: epic.py
-    note: (Personal Project)
-    url: https://github.com/younghwanoh/ep-py
-    year: 2014-2017
-    description: A tiny Python project featuring an easy graph plotting interface integrated with a simple parser. epic.py is designed to support high-level API for Python graph plotting, thereby handling some frequent use cases using a few lines of code. Although I suffered from the overhead of maintaining documentation, I've much enjoyed the handy tool with my colleagues.
+- title: 'epic.py: Easy Graph Plotting Library'
+  note: (Personal Project)
+  highlight: epic.py
+  year: 2014-2017
+  url: https://github.com/younghwanoh/ep-py
+  description: A small Python graph-plotting library with a high-level interface and integrated parser.
+- title: Implementation of Iterative Pruning on TensorFlow
+  note: (Personal Project)
+  year: 2016
+  url: https://github.com/younghwanoh/impl-pruning-tf
+  description: An implementation of iterative DNN pruning using TensorFlow sparse operators.
+- title: 'libnumber: A Portable, Automatic Data Quantizer for Deep Neural Networks'
+  highlight: libnumber
+  year: 2018
+  url: https://github.com/SNU-ARC/libnumber
+  description: libnumber supports variable-width quantized formats and layer-wise quantization for weights and activations.
+  contrib: I designed and integrated its interface with an HLS-based performance estimator.
+- title: 'OpenDNN: An Open-source, cuDNN-like Deep Learning Primitive Library'
+  highlight: OpenDNN
+  year: 2019
+  url: https://github.com/SNU-ARC/opendnn
+  description: OpenDNN supports frameworks and hardware architectures including CPUs, GPUs, and FPGAs using CUDA and OpenCL.
+  contrib: I developed GPU/FPGA kernels and designed the structure of the in-house DNN inference framework.
+- title: 'UDLC: Universal Deep Learning Compiler'
+  note: (Under Development)
+  highlight: UDLC
+  year: 2023
+  description: UDLC is an MLIR-based compilation framework that supports a wide range of accelerator platforms, including GPUs for datacenters, custom NPUs, and PIM devices. It supports heterogeneous distributed systems through hardware architecture graphs and specifications.
+  contrib: I focused on dynamically shaped inputs, asynchronous operator scheduling, and dynamic tensor offloading between device DRAM, host DRAM, and NVMe.
 
 talks:
-  - host: Furiosa AI (AI Semiconductor Start-up)
-    city: South Korea
-    date: April 2021
-    title: "Layerweaver: Maximizing Resource Utilization of Neural Processing Units via Layer-Wise Scheduling"
+- host: Furiosa AI (AI Semiconductor Start-up)
+  city: South Korea
+  date: April 2021
+  title: 'Layerweaver: Maximizing Resource Utilization of Neural Processing Units via Layer-Wise Scheduling'
 
 activities:
-  - name: Reviewer - IEEE Computer Architecture Letters, 2025
-  - name: Reviewer - IEEE Transactions on Computers, 2024
+- name: Reviewer
+  title: IEEE Transactions on Computers
+  year: 2024
+- name: Reviewer
+  title: IEEE Computer Architecture Letters
+  year: 2025
+- name: External Program Commitee
+  title: MLSys '26
+  year: 2026
+- name: Reviewer
+  title: NeurIPS '26
+  year: 2026
+- name: Reviewer
+  title: ICML '26
+  year: 2026
+- name: Program Committee
+  title: HPCA '27
+  year: 2026
 
 ref:
   - name: Jae W. Lee

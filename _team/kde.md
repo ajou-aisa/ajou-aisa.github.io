@@ -6,7 +6,7 @@ image: kde.jpg
 image_hidden: # secondary image when hovering mouse, works only if image is defined
 name_en: Do-eon Kim
 name_kr: 김도언
-position: ug
+position: ms
 interest: LLM Serving System
 skills: C, Python
 joined: 2026

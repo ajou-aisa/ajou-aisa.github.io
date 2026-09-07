@@ -4,39 +4,22 @@
   {% if site.enable_publication_thumbnails %}
     <div class="col col-sm-2 abbr">
       {%- if entry.abbr -%}
-        {% assign entry_abbr_arr = entry.abbr | split: " ’" %}
-        {% assign entry_abbr = entry_abbr_arr[0] | strip %}
-        {% assign txt_color = 'var(--global-text-color) !important' %}
-        {%- if site.data.venues[entry_abbr] or entry_abbr contains "Poster" or entry_abbr contains "Workshop" -%}
-          {% assign venue_style = null %}
-          {% if site.data.venues[entry_abbr].color != blank %}
-            {% assign venue_sty = site.data.venues[entry_abbr].color | prepend: 'style="background-color:' | append: ';' %}
-            {% if site.data.venues[entry_abbr].txt_color != blank %}
-              {% assign txt_color = site.data.venues[entry_abbr].txt_color | | prepend: "color:" | append: " !important" %}
-            {% endif %}
-            {% assign venue_style = txt_color | prepend: venue_sty | append: '"' %}
-          {% elsif entry_abbr contains "Poster" %}
-            {% assign venue_sty = "#9fb4c7" | prepend: 'style="background-color:' | append: ';' %}
-            {% assign venue_style = "color: #0a1015 !important" | prepend: venue_sty | append: '"' %}
-          {% elsif entry_abbr contains "Workshop" %}
-            {% assign venue_sty = "#9fb4c7" | prepend: 'style="background-color:' | append: ";" %}
-            {% assign venue_style = "color: #0a1015 !important" | prepend: venue_sty | append: '"' %}
-          {%- endif -%}
-          <abbr
-            class="badge rounded w-100"
-            {% if venue_style %}
-              {{ venue_style }}
-            {% endif -%}
-          >
-            {% if site.data.venues[entry.abbr].url %}
-              <a href="{{ site.data.venues[entry.abbr].url }}">{{ entry.abbr }}</a>
-            {% else %}
-              {{- entry.abbr -}}
-            {% endif %}
-          </abbr>
-        {% else %}
-          <abbr class="badge rounded w-100">{{ entry.abbr }}</abbr>
+        {% assign entry_abbr = entry.abbr | split: " ‘" | first | split: " ’" | first | split: " '" | first | strip %}
+        {% assign venue_category = site.data.venues[entry_abbr].category %}
+        {% if venue_category == blank %}
+          {% if entry.abbr contains "Workshop" or entry.abbr contains "Poster" or entry.abbr contains "WiP" %}
+            {% assign venue_category = "short-form" %}
+          {% else %}
+            {% assign venue_category = "other" %}
+          {% endif %}
         {% endif %}
+        <abbr class="badge rounded w-100 venue-badge venue-{{ venue_category }}">
+          {% if site.data.venues[entry_abbr].url %}
+            <a href="{{ site.data.venues[entry_abbr].url }}">{{ entry.abbr }}</a>
+          {% else %}
+            {{- entry.abbr -}}
+          {% endif %}
+        </abbr>
       {% endif %}
       {% if entry.preview %}
         {% if entry.preview contains '://' %}
@@ -62,7 +45,11 @@
   <div id="{{ entry.key }}" class="{% if site.enable_publication_thumbnails %}col-sm-8{% else %}col-sm-10{% endif %}">
     <!-- Title -->
     <div class="title">
-      <a href="{{ entry.url | strip }}">{{ entry.title }}</a>
+      {% if entry.url and entry.url != blank %}
+        <a href="{{ entry.url | strip }}">{{ entry.title }}</a>
+      {% else %}
+        <a href="about:blank" target="_blank" rel="noopener">{{ entry.title }}</a>
+      {% endif %}
     </div>
     <div class="author">,
       {% assign author_array_size = entry.author_array | size %}
@@ -170,7 +157,7 @@
     {% assign thesis = 'thesis,mastersthesis,phdthesis' | split: ',' %}
     {% if entry.type == 'article' %}
       {% capture entrytype %}<em>{{ entry.journal | strip }}</em>{% endcapture %}
-    {% elsif entry.type == 'misc' and entry.archivePrefix %}
+    {% elsif entry.type == 'misc' and entry.archiveprefix %}
       {% capture entrytype %}<em>arXiv:{{ entry.eprint | strip }}</em>{% endcapture %}
     {% elsif proceedings contains entry.type %}
       {% capture entrytype %}<em>{{ entry.booktitle | strip }}</em>{% endcapture %}
@@ -201,7 +188,9 @@
       {{ periodical | strip }}.
     </div>
     <div class="periodical">
-      {{ entry.note | strip }}
+      {% if entry.note %}
+        ({{ entry.note | strip }})
+      {% endif %}
     </div>
 
     <!-- Links/Buttons -->

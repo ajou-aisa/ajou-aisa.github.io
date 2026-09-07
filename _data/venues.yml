@@ -1,23 +1,53 @@
 "WWW":
-  color: "#28587b" # grey blue
+  category: software-top
+
+"WWW-Poster":
+  category: software-top
+
+"PPoPP":
+  category: software-top
+
+"PPoPP-Poster":
+  category: software-top
 
 "HPCA":
-  color: "#a63358"
+  category: hardware-top
 
 "ISCA":
-  color: "#c73866"
-
-"PACT":
-  color: "#fe676e"
-
-"ASPLOS":
-  color: "#fd8f52"
-  txt_color: "#0a1015"
+  category: hardware-top
 
 "ISLPED":
-  color: "#ffbd71"
-  txt_color: "#0a1015"
+  category: hardware-top
+
+"PACT":
+  category: cross-layer
+
+"ASPLOS":
+  category: cross-layer
+
+"ICCAD":
+  category: hardware-top
+
+"DAC":
+  category: hardware-top
+
+"JSA":
+  category: journal
+
+"IEEE TCAS-II":
+  category: journal
+
+"IEICE TIS":
+  category: journal
+
+"IEEE MICRO":
+  category: journal
+
+"IEEE Access":
+  category: journal
+
+"IEEE D&T":
+  category: journal
 
 "PHD":
-  color: "#EEEEFF"
-  txt_color: "#0a1015"
+  category: other
