@@ -5,11 +5,11 @@ layout: default
 # Graduate students, please fill all the entries here
 image: jys.png
 image_hidden: # secondary image when hovering mouse, works only if image is defined
-name_en: Yougn-shin Jung
+name_en: YoungShin Jung
 name_kr: 정영신
 position: ug
 interest: Hardware & Software Co-optimized Accelerator Architecture
-skills: C/C++, Python
+skills: C/C++, Rust, Python, Bluespec, Verilog
 joined: 2025 # year
 # optional fields
 socials:
