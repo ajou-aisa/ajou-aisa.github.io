@@ -1,7 +1,7 @@
 ---
 layout: default
 
-image: 
+image: your_pic.png
 image_hidden: # secondary image when hovering mouse, works only if image is defined
 name_en: Jisung Park
 name_kr: 박지성
@@ -19,4 +19,3 @@ more_info:
 
 
 ---
-
