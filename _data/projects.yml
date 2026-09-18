@@ -35,3 +35,12 @@ projects:
   pi: 오영환
   active: true
   students: 조찬혁, 김도언, (박성수, 정훈철)
+- title: test
+  registration: test
+  institute: test
+  start: '2026-09-01'
+  end: '2030-08-31'
+  funding: 182,400,000
+  pi: ㅈㅈㅈ
+  active: true
+  students: ''
