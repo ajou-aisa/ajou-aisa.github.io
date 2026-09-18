@@ -877,11 +877,28 @@ ul.bib-list {
         }
 
         .venue-badge {
+          display: inline-flex;
+          align-items: center;
+          justify-content: center;
+          box-sizing: border-box;
+          min-height: 1.45rem;
+          padding: 0.24rem 0.5rem 0.16rem;
           border: 1px solid transparent;
+          font-size: 0.85rem;
+          line-height: 1;
+          white-space: nowrap;
+          vertical-align: middle;
 
           a {
             color: inherit !important;
           }
+        }
+
+        .publication-venue-badge {
+          flex: 0 0 9rem;
+          width: 9rem;
+          min-width: 9rem;
+          max-width: 9rem;
         }
 
         // Category palette derived from the site's original venue colors.
@@ -1049,7 +1066,7 @@ ul.bib-list {
   }
 }
 
-.venue-key {
+.publications.venue-key {
   margin-top: 0.35rem;
   margin-bottom: 1.25rem;
 
@@ -1080,10 +1097,11 @@ ul.bib-list {
           align-items: center;
           justify-content: center;
           width: auto !important;
-          min-width: 4.25rem;
+          min-width: 4rem;
+          min-height: 1.2rem;
           margin: 0;
-          padding: 0.3em 0.5em;
-          font-size: 0.68rem;
+          padding: 0.2em 0.42em;
+          font-size: 0.75rem;
           font-weight: 400;
           line-height: 1;
           vertical-align: middle;

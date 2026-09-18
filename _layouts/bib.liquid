@@ -13,7 +13,7 @@
             {% assign venue_category = "other" %}
           {% endif %}
         {% endif %}
-        <abbr class="badge rounded w-100 venue-badge venue-{{ venue_category }}">
+        <abbr class="badge rounded venue-badge publication-venue-badge venue-{{ venue_category }}">
           {% if site.data.venues[entry_abbr].url %}
             <a href="{{ site.data.venues[entry_abbr].url }}">{{ entry.abbr }}</a>
           {% else %}
