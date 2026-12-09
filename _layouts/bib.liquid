@@ -13,13 +13,10 @@
             {% assign venue_category = "other" %}
           {% endif %}
         {% endif %}
-        <abbr class="badge rounded venue-badge publication-venue-badge venue-{{ venue_category }}">
-          {% if site.data.venues[entry_abbr].url %}
-            <a href="{{ site.data.venues[entry_abbr].url }}">{{ entry.abbr }}</a>
-          {% else %}
-            {{- entry.abbr -}}
-          {% endif %}
-        </abbr>
+        <button type="button" class="badge rounded venue-badge publication-venue-badge venue-{{ venue_category }}"
+                data-venue-filter="{{ venue_category }}" aria-pressed="false">
+          {{- entry.abbr -}}
+        </button>
       {% endif %}
       {% if entry.preview %}
         {% if entry.preview contains '://' %}

@@ -67,7 +67,7 @@ layout: page
           {% when 'ug' %}
             {% assign pos = "Undergraduate" %}
         {% endcase %}
-        <div class="col-11 col-sm-4 highlight1">
+        <div class="col-11 col-sm-4 highlight1 team-entry">
         <b><em>{{ member.name_en }}</em></b> {% if member.name_kr %}<small>({{ member.name_kr }})</small> {% endif %}
         <p><small>
         {{ pos }}, {{ member.graduation }}.<br>
@@ -84,7 +84,7 @@ layout: page
     <h5 class="alumni-category">Undergraduate</h5>
     <div class="alumni row">
     {% for member in undergraduate_alumni %}
-        <div class="col-11 col-sm-4 highlight1">
+        <div class="col-11 col-sm-4 highlight1 team-entry">
         <b><em>{{ member.name_en }}</em></b> {% if member.name_kr %}<small>({{ member.name_kr }})</small> {% endif %}
         <p><small>
         Undergraduate{% if member.graduation %}, {{ member.graduation }}{% endif %}.<br>

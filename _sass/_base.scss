@@ -895,6 +895,7 @@ ul.bib-list {
         }
 
         .publication-venue-badge {
+          margin-bottom: 0.5rem;
           flex: 0 0 9rem;
           width: 9rem;
           min-width: 9rem;
@@ -1092,7 +1093,7 @@ ul.bib-list {
       .abbr {
         margin: 0;
 
-        abbr {
+        .venue-badge {
           display: inline-flex;
           align-items: center;
           justify-content: center;
@@ -1111,10 +1112,83 @@ ul.bib-list {
   }
 }
 
+.team-entry,
+#publication-results ol.bibliography > li {
+  position: relative;
+  isolation: isolate;
+
+  &::before {
+    position: absolute;
+    z-index: -1;
+    inset: -0.4rem -0.75rem;
+    background: var(--global-text-color);
+    opacity: 0;
+    pointer-events: none;
+    content: "";
+
+    @media (prefers-reduced-motion: no-preference) {
+      transition: opacity 160ms ease-out;
+    }
+  }
+
+  @media (hover: hover) {
+    &:hover::before {
+      opacity: 0.065;
+    }
+  }
+}
+
+.team-entry::before {
+  bottom: 0;
+  left: 0;
+}
+
+#publication-results {
+  --year-heading-padding: 1rem;
+  --year-heading-line-height: 2.4rem;
+  --year-heading-overlap: 2rem;
+  --publication-gap: 1rem;
+
+  h2.bibliography {
+    position: relative;
+    z-index: 1;
+    pointer-events: none;
+    padding-top: var(--year-heading-padding);
+    line-height: var(--year-heading-line-height);
+    margin-bottom: calc(-1 * var(--year-heading-overlap));
+  }
+
+  ol.bibliography > li {
+    margin-bottom: var(--publication-gap);
+
+    &::before {
+      inset: calc(-0.5 * var(--publication-gap)) 0;
+    }
+  }
+
+  // The year heading uses a negative margin to share space with the first entry.
+  h2.bibliography + ol.bibliography > li:nth-child(1 of :not(.unloaded))::before {
+    top: calc(var(--year-heading-overlap) - var(--year-heading-padding) - var(--year-heading-line-height));
+  }
+
+  ol.bibliography:has(+ h2.bibliography) > li:nth-last-child(1 of :not(.unloaded))::before {
+    bottom: calc(-1 * var(--publication-gap));
+  }
+}
+
 .publication-search-bottom {
   margin-top: 2rem;
   padding-top: 1rem;
   border-top: 1px solid var(--global-divider-color);
+}
+
+.publications button[data-venue-filter] {
+  cursor: pointer;
+
+  &:focus-visible {
+    outline: 1px solid var(--global-text-color);
+    outline-offset: 1px;
+  }
 }
 
 .funded-projects {
